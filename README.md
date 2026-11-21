@@ -1,6 +1,6 @@
 # Duyinbu · The Ferrying Ledger
 
-**English** | [简体中文](README.zh-CN.md)
+**English** | [简体中文](README.zh-CN.md) | [Documentation index](docs/README.md)
 
 > *The ledger that ferries souls across the underworld.*
 
@@ -8,7 +8,7 @@ A Chinese folk-horror game series. One HTML file, zero external assets, opens in
 
 > **Status and scope.** This repository publishes **source, documentation and offline build artifacts only**. The project has **not** obtained a Chinese game publication licence (版号) and is **not distributed in mainland China** in playable form. No hosted playable build is provided — GitHub Pages is deliberately not enabled. Everything depicted is fiction: the rituals, talismans and incantations in this work are invented for the story, cannot be performed, and should not be imitated.
 >
-> See [COMPLIANCE.md](COMPLIANCE.md) for the current status and the four outstanding action items, and [ROADMAP.md](ROADMAP.md) for the phase plan.
+> See [COMPLIANCE.md](COMPLIANCE.md) for the current status and the four outstanding action items, [ROADMAP.md](ROADMAP.md) for the phase plan, and [docs/README.md](docs/README.md) for the full document set.
 
 ---
 
@@ -22,13 +22,13 @@ The day a name is struck through, that person dies.
 
 Every chapter gives a complete, rational explanation for what happened. Every chapter also leaves behind one nail that the explanation cannot hold. Five nails, five chapters, one answer — and the answer is still not spoken aloud at the end of chapter five.
 
-This repository is the workshop: the playable demo, the engine notes, and the parts of the world bible that are safe to publish.
+This repository is the workshop: the playable demo, the engine notes, and the written world underneath it.
 
 ---
 
 ## Play
 
-**Fastest way** — download `index.html` and double-click it. No build step, no server, no install. It runs offline.
+**Fastest way** — download `index.html` from Releases and double-click it. No build step, no server, no install. It runs offline.
 
 **There is no hosted build.** GitHub Pages is deliberately not enabled and no online playable link is published anywhere. Download the file, run it locally. An itch.io page for overseas distribution will host a **download**, not an in-browser build. See [COMPLIANCE.md](COMPLIANCE.md) for why.
 
@@ -69,6 +69,44 @@ The single-file form is a deliberate constraint, not a shortcut. It is the reaso
 
 ---
 
+## Documentation
+
+Everything written down lives in [`docs/`](docs/README.md) — one index, six folders.
+
+| Folder | Contents |
+|---|---|
+| [`docs/canon/`](docs/canon/README.md) | **The canon.** Four layers, version **v3.2**: iron laws, the number registry, the ruling log, the world bible, three fascicles — plus the script that checks them |
+| [`docs/story/`](docs/story/) | The five-chapter outline, the thousand-year cut with full character files, one standalone five-scene unit |
+| [`docs/design/`](docs/design/) | The twelve-house matrix, the twelve-hour duty rota, the walking-men branch, the house that stays empty, the art spec |
+| [`docs/research/`](docs/research/) | Folklore sourcing, genre positioning, regional expansion, compliance, repository strategy, one browser benchmark |
+| [`docs/ops/`](docs/ops/) | How the canon was stabilised, the universe conversion, the expansion formula, the four-week acceptance run |
+| [`docs/legacy/`](docs/legacy/) | Superseded drafts. Read-only, kept on purpose |
+
+Two rules, and they carry the weight:
+
+- **Numbers live in [`docs/canon/NUMBERS.md`](docs/canon/NUMBERS.md) and nowhere else.** No second copy, in any file, anywhere.
+- **Numbers change in one order**: add a ruling to `RULINGS.md` → change `NUMBERS.md` → then fix whatever quotes it.
+
+The canon is checkable, not just readable:
+
+```bash
+cd docs/canon
+python3 check_canon.py                             # read-only
+python3 check_canon.py --write                     # rewrite the contradiction report
+python3 check_canon.py --code /path/to/index.html  # include rota-versus-code
+```
+
+The trunk carries no game source — the playable file exists only inside release archives — so the rota-versus-code check is skipped and reported as a single MINOR:
+
+| Run | Result |
+|---|---|
+| Trunk as-is | `BLOCKER 0 ｜ MAJOR 0 ｜ MINOR 1 ｜ PASS 44` |
+| Pointed at the game source | `BLOCKER 0 ｜ MAJOR 0 ｜ MINOR 0 ｜ PASS 48` |
+
+The docs are written in Chinese; these two READMEs are the English-facing surface. No English translation of the canon is planned — it is a working document, not a manuscript.
+
+---
+
 ## Repository layout
 
 ```
@@ -77,15 +115,29 @@ The single-file form is a deliberate constraint, not a shortcut. It is the reaso
 ├── README.zh-CN.md             # 简体中文
 ├── COMPLIANCE.md               # publication status, red lines, open action items
 ├── ROADMAP.md                  # phase plan: single track now, dual-track later
+├── CONTRIBUTING.md             # how to send a patch
+├── CONTRIBUTING.zh-CN.md
+├── SECURITY.md                 # how to report a vulnerability
+├── SECURITY.zh-CN.md
 ├── LICENSE                     # AGPL-3.0 — applies to code
 ├── LICENSE-SCOPE.md            # which path falls under which licence
 ├── THIRD_PARTY_NOTICES.md      # third-party components and their terms
-└── LICENSES/
-    ├── AGPL-3.0.txt            # applies to code
-    └── CC-BY-NC-SA-4.0.txt     # applies to narrative, docs, world bible
+├── LICENSES/
+│   ├── AGPL-3.0.txt            # applies to code
+│   └── CC-BY-NC-SA-4.0.txt     # applies to narrative, docs, world bible
+└── docs/
+    ├── README.md               # index — read this one first
+    ├── canon/                  # single source of truth (v3.2) + check_canon.py
+    ├── story/                  # outlines and scripts
+    ├── design/                 # houses, rota, walking-men, art spec
+    ├── research/               # folklore, positioning, compliance
+    ├── ops/                    # production and engineering records
+    └── legacy/                 # superseded drafts
 ```
 
 No `index.html` here. The playable thing comes from Releases only — an HTML file sitting in a trunk can be rendered into a playable page by any third-party preview service from a single raw URL, and that cannot be blocked by a notice. So it gets no position to be rendered from. Licences and asset notes travel inside the archive.
+
+The docs are the opposite case and are published in the trunk on purpose: a document that cannot be read without downloading an archive is a document nobody reads.
 
 ---
 
@@ -107,7 +159,9 @@ All place names are fictional. Any resemblance to real locations is coincidental
 
 - [x] Playable single-file demo
 - [x] Five-chapter story outline
+- [x] Canon stabilised — four layers, 20 iron laws, 29 rulings, script-checked
 - [x] Offline-only delivery — no GitHub Pages, no hosted playable build (by design)
+- [x] Documentation consolidated under `docs/`
 - [ ] itch.io page serving a downloadable build (overseas)
 - [ ] Modular source split, keeping the single-file release as a build artifact
 - [ ] English localisation of in-game text
@@ -117,7 +171,7 @@ All place names are fictional. Any resemblance to real locations is coincidental
 
 | Platform | Role | Status |
 |---|---|---|
-| **GitHub** | Source, world bible, devlog | live |
+| **GitHub** | Source, canon, devlog | live |
 | **itch.io** | Playable pages, overseas payments | planned |
 | **Patreon** | Recurring support (international) | planned |
 | **爱发电 (Afdian)** | Recurring support (mainland China) | planned |
@@ -155,8 +209,6 @@ There is exactly one form of the playable thing: **an offline archive**.
 
 Offline delivery is not a gesture, it is isolation. A page that a URL can open turns a source repository into an online publication — and when the form changes, so does every rule that applies to it.
 
-The first release archive ships with the phase-one demo. Until then there is no playable form in this repository: no "take a quick look" link is parked here in the meantime.
-
 The archive holds **source as written** — not minified, not obfuscated, no build step. Getting the zip means getting the source, which is what discharges the AGPL obligation; a second copy in the trunk is not required.
 
 ---
@@ -183,9 +235,10 @@ What this does, and what it does not do:
 | Textures, materials, scene | Generated procedurally in code (`CanvasTexture`) — **not** model output | — |
 | Sound and ambience | Synthesised at runtime with the Web Audio API, no samples | — |
 | Key art, posters, promo images (published outside this repo) | Generative model output, hand-retouched | Visible in-image label; tool-written metadata retained, not stripped, not erased by re-compression |
+| Written documents in `docs/` | Drafted with AI assistance, then reviewed, corrected and ruled on by hand | The canon files carry AIGC metadata headers; the ruling log records every change |
 | Typefaces | System fonts, not redistributed | See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
 
-Under the Measures for Labeling AI-Generated Synthetic Content (in force 2025-09-01), AI-made art ships with a visible label and unwashed metadata. The current demo's visuals and audio are generated live by code, so they are not AIGC and there is no metadata to wash — stated plainly rather than blurred for convenience. Unlicensed assets do not enter this repository; anything of doubtful origin is removed and replaced.
+Under the Measures for Labeling AI-Generated Synthetic Content (in force 2025-09-01), AI-made art ships with a visible label and unwashed metadata. The demo's visuals and audio are generated live by code, so they are not AIGC and there is no metadata to wash. The written canon is a different case and is labelled as such: machine-drafted, human-ruled. Unlicensed assets do not enter this repository; anything of doubtful origin is removed and replaced.
 
 ---
 
@@ -194,7 +247,7 @@ Under the Measures for Labeling AI-Generated Synthetic Content (in force 2025-09
 This project is **path-based dual-licensed**, because code and story have opposite needs: code wants to travel, narrative wants to stay yours.
 
 - **Code** — `index.html` and everything executable in it: **AGPL-3.0**. If you modify it and let people interact with it over a network, you must offer those users the source.
-- **Narrative and docs** — story outlines, world bible, design notes: **CC BY-NC-SA 4.0**. Share and adapt freely, no commercial use, derivatives under the same licence.
+- **Narrative and docs** — story outlines, world bible, design notes, everything under `docs/`: **CC BY-NC-SA 4.0**. Share and adapt freely, no commercial use, derivatives under the same licence.
 - **Name and series marks** — `渡阴簿` / `Duyinbu` and the series identity remain all rights reserved. Fork the code, don't ship it under this name.
 
 See [LICENSE-SCOPE.md](LICENSE-SCOPE.md) for the exact path-by-path split.
@@ -220,6 +273,8 @@ Commercial licensing enquiries: open an issue.
 This is a one-person project with an open door. Bug reports, typo fixes, rendering oddities on your device, and translation corrections are all welcome.
 
 Before a large pull request, open an issue first — the series is tightly plotted and some changes will conflict with later chapters. I would rather say no early than unwind it later.
+
+If you want to change something in `docs/canon/`, read [`docs/canon/README.md`](docs/canon/README.md) first. The canon has an order of operations, and a patch that skips it will be sent back.
 
 ---
 

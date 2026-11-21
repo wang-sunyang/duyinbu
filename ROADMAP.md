@@ -1,3 +1,14 @@
+---
+AIGC:
+    Label: "1"
+    ContentProducer: 001191440300708461136T1XGW3
+    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_74f4ff7ce59a11f1bfe1525400dc9a98
+    ReservedCode1: M/fIdLXmMFTKB0TfoHjAD1DNpdrr4yBPsc1PPi7Lmfsp1gncD0Yem04vSCiLrYZre7tURrcNqOHn/TpYqVlFnBjSPVVhK1U9emSWWC6JUFlGh+zGLegjFEnhgIEAFeVtPJpkWJYdAqm4sHCn09SB8RqHbXApQMqxcx0THrLZL7i/378CoTuxC4sRAtY=
+    ContentPropagator: 001191440300708461136T1XGW3
+    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_74f4ff7ce59a11f1bfe1525400dc9a98
+    ReservedCode2: M/fIdLXmMFTKB0TfoHjAD1DNpdrr4yBPsc1PPi7Lmfsp1gncD0Yem04vSCiLrYZre7tURrcNqOHn/TpYqVlFnBjSPVVhK1U9emSWWC6JUFlGh+zGLegjFEnhgIEAFeVtPJpkWJYdAqm4sHCn09SB8RqHbXApQMqxcx0THrLZL7i/378CoTuxC4sRAtY=
+---
+
 # 路线：一期维持现状，二期再谈双轨
 
 **English summary** — Decision of 2026-11-21: Phase 1 keeps a single track. Nothing in the story's core is adjusted for publishing approval. A mainland-facing "disenchanted" edition is a **Phase 2 option only**, not current work, and it starts only after overseas distribution is running. Phase 2 pre-work is three zero-cost habits, listed below — no rewrite, no split files.
@@ -111,3 +122,4 @@ assets/
 ---
 
 *最后更新：2026-11-21*
+*（内容由AI生成，仅供参考）*
