@@ -48,8 +48,16 @@ AIGC:
 - **做什么**：不启用 GitHub Pages；仓库与任何推广物料中不放「点开就能玩」的链接。demo 以文件形式提供——只从 Release 取 `duyinbu-<版本>.zip`，解压后本地双击运行。**仓库主干不存放任何 HTML 文件**，可玩文件在仓库内没有任何可被第三方渲染的位置。
 - **为什么**：可在线直接游玩 = 在境内提供网络游戏出版服务，形态从「开放源码」变成「擅自上网出版」，且触发实名/防沉迷义务。
 - **验收**：仓库 Settings → Pages 为未启用；README 与推广物料中不存在任何在线试玩 URL；主干（含全部子目录）不存在 `.html` 文件，`git ls-files '*.html'` 输出为空。
+- **验收记录（2026-11-21 实测，已通过）**：
+  - `GET /repos/wang-sunyang/duyinbu/git/trees/main?recursive=1` → 8 个 blob，`.html` / `.htm` 命中数为 0。
+  - `GET /repos/wang-sunyang/duyinbu/pages` → `404 Not Found`。GitHub 对「未启用 Pages」的仓库在该端点返回 Not Found，而非权限错误；已用同 token 对两个已启用站点做对照，均返回 `200`（`build_type=legacy`，`source=main:/`），证明 404 表示「无站点」而非「无权限」。
+  - 可复现：把两处查询重跑一遍即可复核，不依赖截图。
 - **已执行的硬隔离**：公开仓库中的 HTML 会被第三方预览服务（htmlpreview、statically、jsDelivr 等）用一条 raw 地址渲染成可玩页面，本项目不控制这些服务，也拦不住。声明只能做事后抗辩。因此 `index.html` 已移出版本库主干，改为 Release 附件（`duyinbu-<版本>.zip`）提供，仓库只保留说明、文档与许可。压缩包内是未压缩、未混淆的原样源码，AGPL 的源码可得性义务由该附件满足。
 - **剩余注意**：Release 附件同样可能被第三方下载后另行托管。区别在于项目方不再提供一个稳定、可被预览服务直接抓取的渲染入口，也不在任何物料中指向在线可玩形态。
+- **复核项：同账号下已启用 Pages 的站点（新增，2026-11-21）**：`wang-sunyang/wang-sunyang.github.io` 与 `nightglean/nightglean.github.io` 两个仓库均已启用 Pages（`build_type=legacy`，发布源为 `main` 分支根目录）。这意味着存在一条比「转公开 + 开 Pages」更省事得多的泄漏路径——把可玩文件放进这两个仓库的任意子目录，`https://<user>.github.io/duyinbu/` 立即成为在线可玩页面，无需新建仓库、无需开启 Pages、无需任何设置变更。
+  - 硬约束：可玩 HTML 不得进入这两个站点仓库的任何路径，包括 `posts/`、测试目录、草稿目录。
+  - 现状（2026-11-21 核对）：`wang-sunyang.github.io` 共 5 个 HTML（`index.html`、`blog.html`、`404.html`、`posts/handwritten-html.html`、`posts/three-habits.html`），`nightglean.github.io` 共 2 个（`index.html`、`404.html`），逐个确认均为个人主页与博客页面，不含本项目文件。
+  - 复核方式：对两个仓库各跑一次 `git trees?recursive=1`，检查 HTML 文件名与内容是否涉及本项目；任何新增 HTML 都要过一遍这项检查。
 
 ### ② README 明确不境内发行
 
@@ -80,6 +88,7 @@ AIGC:
 | 项目 | 频率 | 说明 |
 |---|---|---|
 | 境内外网络可达性 | 季度 | itch.io 与推广渠道的可达状态会变，结论随之调整 |
+| Pages 站点污染 | 季度 | 两个已启用 Pages 的站点仓库（`*.github.io`）是否出现可玩 HTML，见 §1 ① 复核项 |
 | AIGC 标识规则 | 半年 | 标识办法仍在配套标准落地期，细则可能补充 |
 | 收入与税务 | 年度 | 爱发电仅收 6% 平台服务费、不代扣个税，需自行年度汇算申报 |
 | 赞助文案合规 | 每次改档位 | 只写「赞助/支持」，不出现「购买/解锁/获取内容」——打赏满额解锁属变相销售，会同时触发版号与经营性资质要求 |
