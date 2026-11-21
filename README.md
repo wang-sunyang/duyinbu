@@ -47,7 +47,7 @@ Folk horror, played at night, in first person. The start screen repeats this not
 | | |
 |---|---|
 | **Content** | funerals, paper effigies, red weddings, corpses, sudden scares. Suggested **16+** |
-| **Light** | short, high-contrast flashes. **Do not play if you have a history of photosensitive epilepsy** |
+| **Light** | short, high-contrast flashes. **Do not play if you have a history of photosensitive epilepsy**. A *reduce flicker* switch on the start screen (also `R` in-game, or the on-screen 闪 button) suppresses screen flashes and high-frequency light pulsing; it defaults on when the system requests reduced motion |
 | **Body** | sudden image and sound stings. Caution if you have a heart or blood-pressure condition, or an anxiety/panic-related condition |
 | **Fiction** | every ritual, talisman and incantation here is invented. None of it can be performed. Do not imitate |
 
@@ -59,7 +59,7 @@ No parental guidance label is attached on purpose. This is not a children's prod
 
 | Layer | Choice | Why |
 |---|---|---|
-| Delivery | One `index.html`, inline JS | Anyone can play it in one click; merges deploy in a minute |
+| Delivery | One `index.html`, inline JS, shipped as a release archive | Unzip, double-click, play — no install, no server, no network |
 | Rendering | Three.js r149 (UMD, CDN) | No bundler, no toolchain, no `node_modules` |
 | Textures | Procedural `CanvasTexture` | Zero binary assets, zero load time, zero licensing surface |
 | Audio | Web Audio API, fully synthesised | Same reason |
@@ -73,7 +73,6 @@ The single-file form is a deliberate constraint, not a shortcut. It is the reaso
 
 ```
 .
-├── index.html                  # the playable demo — the whole game
 ├── README.md                   # English (this file)
 ├── README.zh-CN.md             # 简体中文
 ├── COMPLIANCE.md               # publication status, red lines, open action items
@@ -82,8 +81,11 @@ The single-file form is a deliberate constraint, not a shortcut. It is the reaso
 ├── LICENSE-SCOPE.md            # which path falls under which licence
 ├── THIRD_PARTY_NOTICES.md      # third-party components and their terms
 └── LICENSES/
+    ├── AGPL-3.0.txt            # applies to code
     └── CC-BY-NC-SA-4.0.txt     # applies to narrative, docs, world bible
 ```
+
+No `index.html` here. The playable thing comes from Releases only — an HTML file sitting in a trunk can be rendered into a playable page by any third-party preview service from a single raw URL, and that cannot be blocked by a notice. So it gets no position to be rendered from. Licences and asset notes travel inside the archive.
 
 ---
 
@@ -140,6 +142,53 @@ If overseas distribution works out, a mainland-facing edition may be considered 
 
 ---
 
+## Delivery
+
+There is exactly one form of the playable thing: **an offline archive**.
+
+| | |
+|---|---|
+| **Sole entry point** | `duyinbu-<version>.zip` on the Releases page. Unzip, double-click `index.html`, open it in a local browser |
+| **Repository contents** | Docs and licences only; no HTML in the trunk. The playable file exists only inside the release archive |
+| **Not done** | No GitHub Pages; no hosted playable URL; no "click and play" build hosted on any platform |
+| **Mainland China** | No playable form (see above) |
+
+Offline delivery is not a gesture, it is isolation. A page that a URL can open turns a source repository into an online publication — and when the form changes, so does every rule that applies to it.
+
+The first release archive ships with the phase-one demo. Until then there is no playable form in this repository: no "take a quick look" link is parked here in the meantime.
+
+The archive holds **source as written** — not minified, not obfuscated, no build step. Getting the zip means getting the source, which is what discharges the AGPL obligation; a second copy in the trunk is not required.
+
+---
+
+## Third-party preview and playability
+
+**The `index.html` in this repository is not authorised, and is not permitted, to be rendered into a playable view and offered to the public by any third-party service.**
+
+The prohibition covers, without being limited to: htmlpreview and its mirrors, statically.io, the HTML-rendering endpoints of jsDelivr / raw.githack / rawgit-class CDNs, "GitHub repository online preview" sites, embedded preview panes in IDEs and editors, and any mirror, proxy, aggregator or fork site that repackages this source as a "web version / H5 version / online demo / play without installing".
+
+What this does, and what it does not do:
+
+- **It is not a licence term.** It does not narrow [LICENSE](LICENSE) or [LICENSE-SCOPE.md](LICENSE-SCOPE.md), and it imposes no technical restriction — other people's servers are not mine to control.
+- **It fixes where responsibility sits.** It pins the act of offering playable content to whoever actually hosts it. This project has never provided, linked to, or recommended a hosted playable form.
+- **It does not absolve me.** A notice cannot stop a renderer. It lets good-faith third parties steer clear early, and it adds one point of argument if a dispute ever arrives. What actually works is the section above: never publishing an address that plays.
+- **Reports are handled.** Uses of the above will be listed here and rights reserved; no third-party hosted build will receive support, fixes or updates from this project.
+
+---
+
+## Asset provenance
+
+| Category | Origin | Marking |
+|---|---|---|
+| Textures, materials, scene | Generated procedurally in code (`CanvasTexture`) — **not** model output | — |
+| Sound and ambience | Synthesised at runtime with the Web Audio API, no samples | — |
+| Key art, posters, promo images (published outside this repo) | Generative model output, hand-retouched | Visible in-image label; tool-written metadata retained, not stripped, not erased by re-compression |
+| Typefaces | System fonts, not redistributed | See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
+
+Under the Measures for Labeling AI-Generated Synthetic Content (in force 2025-09-01), AI-made art ships with a visible label and unwashed metadata. The current demo's visuals and audio are generated live by code, so they are not AIGC and there is no metadata to wash — stated plainly rather than blurred for convenience. Unlicensed assets do not enter this repository; anything of doubtful origin is removed and replaced.
+
+---
+
 ## Licensing
 
 This project is **path-based dual-licensed**, because code and story have opposite needs: code wants to travel, narrative wants to stay yours.
@@ -149,6 +198,18 @@ This project is **path-based dual-licensed**, because code and story have opposi
 - **Name and series marks** — `渡阴簿` / `Duyinbu` and the series identity remain all rights reserved. Fork the code, don't ship it under this name.
 
 See [LICENSE-SCOPE.md](LICENSE-SCOPE.md) for the exact path-by-path split.
+
+### Beyond the licence: territory and use
+
+Licensing and distribution are different questions. A licence says what you may do with the work; the table below says where I publish it. It is a statement of fact, not an added condition.
+
+| | Permitted |
+|---|---|
+| **Mainland China** | Personal local play, offline copying, reading and non-commercial fan work. **No hosted playable form is provided or permitted** |
+| **Overseas** | Downloadable builds via itch.io / Steam |
+| **Forking and reposting** | Allowed, but not as a publicly hosted playable version, and not under this name |
+
+AGPL is a hard constraint on the code (serve it over a network and you owe those users the source); non-commercial is just as hard on the narrative. Together they mean anyone may take the source, and no one may repackage it into an online game.
 
 Commercial licensing enquiries: open an issue.
 

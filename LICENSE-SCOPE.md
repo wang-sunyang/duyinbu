@@ -6,7 +6,7 @@ This repository is **path-based dual-licensed**. One licence cannot serve both t
 
 | Path | Licence | SPDX |
 |---|---|---|
-| `index.html` (all executable content) | GNU Affero General Public License v3.0 | `AGPL-3.0-only` |
+| `index.html` inside the release archive (all executable content) | GNU Affero General Public License v3.0 | `AGPL-3.0-only` |
 | `README.md`, `README.zh-CN.md` | CC BY-NC-SA 4.0 | `CC-BY-NC-SA-4.0` |
 | `LICENSE-SCOPE.md`, `THIRD_PARTY_NOTICES.md` | CC BY-NC-SA 4.0 | `CC-BY-NC-SA-4.0` |
 | `docs/**` (outlines, world bible, design notes) | CC BY-NC-SA 4.0 | `CC-BY-NC-SA-4.0` |
@@ -14,6 +14,9 @@ This repository is **path-based dual-licensed**. One licence cannot serve both t
 | `LICENSE` | AGPL-3.0 text, verbatim | — |
 
 ## The rules behind the split
+
+**0. The licence follows the file, not the path it sits in.**
+The executable file is distributed through the Releases page rather than committed to the trunk. That changes nothing about the licence: the archive is source as written, unminified, and AGPL-3.0 travels with it. Anyone who obtains the build has the source.
 
 **1. Executable content follows the code licence, wherever it lives.**
 If a Markdown or narrative file contains a runnable snippet — a shader, a JavaScript block, a config fragment meant to be executed — that snippet is AGPL-3.0 even though the surrounding prose is not. The file's path decides the prose; the snippet's nature decides the code.

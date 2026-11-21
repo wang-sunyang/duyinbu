@@ -1,3 +1,14 @@
+---
+AIGC:
+    Label: "1"
+    ContentProducer: 001191440300708461136T1XGW3
+    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_7476f098e59a11f1bfe1525400dc9a98
+    ReservedCode1: mrljZLAEKp5Y5ZyO345VElxQ39HgrpqHe66ss0sCH+LHMKNZ3oSwDClCHiHYHcHkSnaxUUxhZeUWIm/g1TjAPzUWxWT64EXUnx/v4vNdRgFszcarsEc/o2lmTZGnQBQSlTCGT/MDP6yfFegFSBprKN5imn/V1c+DULAz+fP/jKPVsf6B1knzgAkwsvQ=
+    ContentPropagator: 001191440300708461136T1XGW3
+    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_7476f098e59a11f1bfe1525400dc9a98
+    ReservedCode2: mrljZLAEKp5Y5ZyO345VElxQ39HgrpqHe66ss0sCH+LHMKNZ3oSwDClCHiHYHcHkSnaxUUxhZeUWIm/g1TjAPzUWxWT64EXUnx/v4vNdRgFszcarsEc/o2lmTZGnQBQSlTCGT/MDP6yfFegFSBprKN5imn/V1c+DULAz+fP/jKPVsf6B1knzgAkwsvQ=
+---
+
 # 合规状态与执行清单
 
 **English summary** — This repository ships **source code, documentation and offline build artifacts only**. The project has **not** obtained a Chinese game publication licence (版号) and is **not distributed in mainland China** in playable form. No hosted playable build is provided. All rituals depicted are fiction and cannot be performed. See §1 for the four current action items.
@@ -34,10 +45,11 @@
 
 ### ① 关闭在线可玩入口
 
-- **做什么**：不启用 GitHub Pages；仓库与任何推广物料中不放「点开就能玩」的链接。demo 以文件形式提供——下载 `index.html` 后本地双击运行，或从 Release 取压缩包。
+- **做什么**：不启用 GitHub Pages；仓库与任何推广物料中不放「点开就能玩」的链接。demo 以文件形式提供——只从 Release 取 `duyinbu-<版本>.zip`，解压后本地双击运行。**仓库主干不存放任何 HTML 文件**，可玩文件在仓库内没有任何可被第三方渲染的位置。
 - **为什么**：可在线直接游玩 = 在境内提供网络游戏出版服务，形态从「开放源码」变成「擅自上网出版」，且触发实名/防沉迷义务。
-- **验收**：仓库 Settings → Pages 为未启用；README 与推广物料中不存在任何在线试玩 URL。
-- **残留风险（必须知道）**：任何公开仓库中的 HTML 都可能被第三方预览服务（htmlpreview、statically、jsDelivr 等）渲染成可玩页面，本项目不控制这些服务。缓解方式：不主动提供链接、不在物料中指向任何在线可玩形态。若需彻底关闭，把 `index.html` 移出版本库主干，改为 Release 附件（zip）内提供，仓库只保留说明与源码。
+- **验收**：仓库 Settings → Pages 为未启用；README 与推广物料中不存在任何在线试玩 URL；主干（含全部子目录）不存在 `.html` 文件，`git ls-files '*.html'` 输出为空。
+- **已执行的硬隔离**：公开仓库中的 HTML 会被第三方预览服务（htmlpreview、statically、jsDelivr 等）用一条 raw 地址渲染成可玩页面，本项目不控制这些服务，也拦不住。声明只能做事后抗辩。因此 `index.html` 已移出版本库主干，改为 Release 附件（`duyinbu-<版本>.zip`）提供，仓库只保留说明、文档与许可。压缩包内是未压缩、未混淆的原样源码，AGPL 的源码可得性义务由该附件满足。
+- **剩余注意**：Release 附件同样可能被第三方下载后另行托管。区别在于项目方不再提供一个稳定、可被预览服务直接抓取的渲染入口，也不在任何物料中指向在线可玩形态。
 
 ### ② README 明确不境内发行
 
@@ -93,3 +105,4 @@
 ---
 
 *最后更新：2026-11-21*
+*（内容由AI生成，仅供参考）*
