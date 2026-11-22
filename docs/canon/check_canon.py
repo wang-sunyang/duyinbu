@@ -348,6 +348,73 @@ def v10_annex(numbers_text, rulings_text):
         add("BLOCKER", "V10-9 格数差异常", "%s − %s ≠ 1" % (should, have))
 
 
+# ---------- V11：笔迹锚点（R-031） ----------
+def v11_handwriting(numbers_text, rulings_text):
+    root = os.path.dirname(HERE) if os.path.basename(HERE) == "canon" else HERE
+
+    def doc(*rel):
+        cand = [os.path.join(root, *rel), os.path.join(HERE, *rel)]
+        for c in cand:
+            t = read(c)
+            if t:
+                return t
+        return ""
+
+    main_out = doc("story", "渡阴簿_系列剧本大纲.md")
+    thousand = doc("story", "渡阴簿_系列剧本大纲_千年线完整版.md")
+    scene5 = doc("story", "渡阴簿_第五章_门槛与对账_场次稿.md")
+
+    # V11-1 RULINGS 有 R-031
+    if "R-031" in (rulings_text or ""):
+        add("PASS", "V11-1 R-031 已裁定", "笔迹锚点在案")
+    else:
+        add("BLOCKER", "V11-1 R-031 缺失", "RULINGS.md 无 R-031")
+
+    # V11-2 两版大纲结局句一致，锚点均为 855
+    k855 = "笔迹和 855 年那张账簿，一模一样"
+    ok_main = k855 in main_out
+    ok_ths = k855 in thousand
+    if ok_main and ok_ths:
+        add("PASS", "V11-2 两版锚点一致", "主版与千年线结局句逐字相同（855）")
+    else:
+        add("BLOCKER", "V11-2 两版锚点不一致",
+            "主版命中=%s，千年线命中=%s" % (ok_main, ok_ths))
+
+    # V11-3 禁止把 1938 复辟为锚点
+    bad = [n for n, t in (("主版", main_out), ("千年线", thousand))
+           if re.search(r"笔迹和\s*1938", t)]
+    if bad:
+        add("BLOCKER", "V11-3 1938 越位为锚点", "命中：%s" % "、".join(bad))
+    else:
+        add("PASS", "V11-3 1938 未越位", "1938 只作物证")
+
+    # V11-4 场次稿两级口径在位
+    if scene5 and "855" in scene5 and ("下限" in scene5):
+        add("PASS", "V11-4 场次两级口径", "1938 = 下限，855 = 锚点")
+    else:
+        add("MAJOR", "V11-4 场次口径缺失", "场次稿缺 855 锚点或下限表述")
+
+    # V11-5 数字已登记
+    need = ["笔迹锚点", "笔迹·可现场比对下限", "笔迹跨度"]
+    miss = [k for k in need if k not in (numbers_text or "")]
+    if not miss:
+        add("PASS", "V11-5 数字已登记", "855 / 1938 下限 / 88·1171 跨度已登记")
+    else:
+        add("MAJOR", "V11-5 数字未登记", "NUMBERS.md 缺：%s" % "、".join(miss))
+
+    # V11-6 不得解释成因（长寿/附身/转世/家传笔法）
+    pat = re.compile(r"(长寿|附身|转世|转生|家传笔法)")
+    hits = []
+    for n, t in (("主版", main_out), ("千年线", thousand), ("场次稿", scene5)):
+        for line in (t or "").splitlines():
+            if "笔迹" in line and pat.search(line):
+                hits.append("%s：%s" % (n, strip_md(line)[:28]))
+    if hits:
+        add("MAJOR", "V11-6 成因被解释", "；".join(hits[:3]))
+    else:
+        add("PASS", "V11-6 成因未说破", "只陈述一模一样，不解释")
+
+
 # ---------- V8：宇宙层完整性（R-027） ----------
 FAM_ORDER = ["孙", "何", "柳", "邓", "陈", "马", "刘", "鲍", "梁", "韦", "胡", "空"]
 IN_108 = {"孙阿六", "何敬玄", "柳元真", "孙见山", "孙守拙", "孙德茂",
@@ -586,6 +653,7 @@ def main():
     v8_universe(roster, narr_names)
     v9_expansion(numbers, roster)
     v10_annex(numbers, rulings)
+    v11_handwriting(numbers, rulings)
 
     order = {"BLOCKER": 0, "MAJOR": 1, "MINOR": 2, "PASS": 3}
     findings.sort(key=lambda x: order.get(x[0], 9))
@@ -610,7 +678,7 @@ def main():
     lines.append("| L0 铁律 | %d 条 |" % n_l0)
     lines.append("| Bible 行数 | %d |" % n_bible)
     lines.append("| 禁用词命中 | %d |" % n_hit)
-    lines.append("| 裁决条目 | %d |" % len(re.findall(r"^### R-\d{3}", rulings or "", re.M)))
+    lines.append("| 裁决条目 | %d |" % len(re.findall(r"^#{2,3} R-\d{3}", rulings or "", re.M)))
     lines.append("")
     for lv, title in [("BLOCKER", "二、BLOCKER（必须改，否则正典自相矛盾）"),
                       ("MAJOR", "三、MAJOR（本版必修）"),
