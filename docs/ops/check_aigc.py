@@ -60,6 +60,16 @@ def walk_all(root):
             yield os.path.relpath(full, root).replace(os.sep, "/"), full
 
 
+def is_yaml_aigc_head(text):
+    """文件以 --- 开头，且首个 --- 块内出现 AIGC: 键，即视为 YAML 伪头。"""
+    if not text.startswith("---"):
+        return False
+    end = text.find("\n---", 3)
+    if end == -1:
+        return False
+    return re.search(r"^AIGC:\s*$", text[:end], re.M) is not None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--root", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
@@ -74,7 +84,7 @@ def main():
             text = open(full, encoding="utf-8", errors="ignore").read()
         except OSError:
             continue
-        if rel.rsplit("/", 1)[-1] in EXEMPT_NAMES or rel.startswith("docs/ops/"):
+        if rel.rsplit("/", 1)[-1] in EXEMPT_NAMES or rel.endswith("check_aigc.py"):
             continue
         for code in FAKE_CODES:
             if code in text:
@@ -85,8 +95,7 @@ def main():
         checked += 1
         text = open(full, encoding="utf-8").read()
 
-        m = HEAD_RE.match(text)
-        if m and HEAD_AIGC_RE.search(m.group(0)):
+        if is_yaml_aigc_head(text):
             fail["C-2"].append(rel)
 
         if is_legal(rel) or is_exempt(rel):
