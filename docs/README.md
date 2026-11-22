@@ -21,7 +21,7 @@
 
 ## canon/ — 正典
 
-唯一事实源。四层结构（L0 铁律 / L1 系列层 / L2 传疑 / L3 表现），版本 **v3.3**（v3.3 为程序类，正典事实零变动）。
+唯一事实源。四层结构（L0 铁律 / L1 系列层 / L2 传疑 / L3 表现），版本 **v3.2**。
 
 | 文件 | 是什么 |
 |---|---|
@@ -33,7 +33,7 @@
 | [`canon/渡阴簿_设定总纲_World_Bible_v2.0.md`](canon/渡阴簿_设定总纲_World_Bible_v2.0.md) | 权威散文文本（内容 v2.1，543 行；文件名保留 v2.0 以免断引用） |
 | [`canon/L0_铁律清单.md`](canon/L0_铁律清单.md) | 20 条冻结铁律，带 A-01—A-20 断言。只能换作品，不能修 |
 | [`canon/NUMBERS.md`](canon/NUMBERS.md) | 全部可核数字的唯一来源 |
-| [`canon/RULINGS.md`](canon/RULINGS.md) | 裁决日志：R-001—R-030，另有 P-01—P-04 待决 |
+| [`canon/RULINGS.md`](canon/RULINGS.md) | 裁决日志：R-001—R-029，另有 P-01—P-04 待决 |
 | [`canon/登场清单.md`](canon/登场清单.md) | 叙事层人物台账与降级档案 |
 | [`canon/分册/`](canon/分册/) | 三分册：时间轴与人物 / 家族与走脚 / 空间与美学 |
 | [`canon/check_canon.py`](canon/check_canon.py) | 十类校验脚本 V1—V10 |
@@ -83,8 +83,6 @@
 | [`ops/渡阴簿_奇点膨胀模型_2026-11-21.md`](ops/渡阴簿_奇点膨胀模型_2026-11-21.md) | 108 之后怎么办：续卷公式的推导 |
 | [`ops/渡阴簿_四周落地验收报告_2026-11-21.md`](ops/渡阴簿_四周落地验收报告_2026-11-21.md) | 四周执行结果与指标核对 |
 | [`ops/移出主干_操作说明.md`](ops/移出主干_操作说明.md) | 把 `index.html` 移出版本库主干的落地步骤与理由 |
-| [`ops/发布前AI标识检查清单.md`](ops/发布前AI标识检查清单.md) | 每个发布节点要重跑的 AIGC 标识动作清单（T1 public / T2 Steam / T3 上架 / T4 出版） |
-| [`ops/check_aigc.py`](ops/check_aigc.py) | AIGC 标识自检脚本：伪编码、伪头、尾注缺失、法律文本误标，四项一次跑完 |
 | [`ops/渡阴簿_对外传播风险提示.md`](ops/渡阴簿_对外传播风险提示.md) | 九条禁忌的对外表述 + 六个传播风险口径、护城河、禁用清单与回应模板 |
 
 ## legacy/ — 已取代的旧稿
@@ -127,13 +125,10 @@ python3 check_canon.py --code /path/to/index.html   # 连轮值表与代码 case
 
 ## 状态
 
-- 正典版本 **v3.3**（另册存根 / W-11 / R-029；R-030 为程序类裁决，事实零变动）
+- 正典版本 **v3.2**（另册存根 / W-11 / R-029）
 - 最近一次完整校验：`BLOCKER 0 ｜ MAJOR 0 ｜ MINOR 0 ｜ PASS 48`
 - 2026-11-22：全部文档归入 `docs/`，按 canon / story / design / research / ops / legacy 六类归档
-- 2026-11-22：AIGC 标识整改——移除 40 份文档的伪编码 YAML 头，统一为文末可见标识；新增仓库根 [AIGC.md](../AIGC.md) 作总声明，`check_aigc.py` 自检四项全绿
 
 ---
 
 *文档目录本身不含许可授权，许可见仓库根 [LICENSE-SCOPE.md](../LICENSE-SCOPE.md)。*
-
-> AI 生成初稿，人工裁校定稿。2026-11-22
