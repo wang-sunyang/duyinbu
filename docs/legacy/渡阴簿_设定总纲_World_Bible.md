@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_348be82be59211f1bfe1525400dc9a98
-    ReservedCode1: UPfmpUtOeMZbZFgvFP9KRdSJmtjKMKESKWtybYLE0s/zYqqBmd1ZafZaC7+YGjxxKRDd0NLocGc+hnX73L3958Gx4hUGaWzm7Ri6BA3JZIofrEIAYTbEoDDB7ChnyGQNbPOV5SOXtIBwfg3moO0BHy5A/DLCHBJty0rpPrqS6ZkOiNOj/al8kUunVKM=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_348be82be59211f1bfe1525400dc9a98
-    ReservedCode2: UPfmpUtOeMZbZFgvFP9KRdSJmtjKMKESKWtybYLE0s/zYqqBmd1ZafZaC7+YGjxxKRDd0NLocGc+hnX73L3958Gx4hUGaWzm7Ri6BA3JZIofrEIAYTbEoDDB7ChnyGQNbPOV5SOXtIBwfg3moO0BHy5A/DLCHBJty0rpPrqS6ZkOiNOj/al8kUunVKM=
----
-
 # 《渡阴簿》· 设定总纲（World Bible）
 
 > 版本 1.1 ｜ 2026-11-21

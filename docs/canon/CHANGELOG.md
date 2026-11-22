@@ -1,17 +1,21 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_bd959a48e5be11f19db6525400638852
-    ReservedCode1: bH4rwOKKk5yu0qJv0zTmHZmT9S34SGQ5JFOUKQ+QYUKsWS3LaIaZ25iBlliaMRn2619tyR8v2LrKXz+r2eYQGxU0ILKhh+hANtikQszvW8Y+LHsDbheAZQ5GIdFhKTWDT4flVTmZiWvRYUTSq8bWL+UCgEVzvw0IjW3x94UGsZZttt0XfGusbvCXGi8=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_bd959a48e5be11f19db6525400638852
-    ReservedCode2: bH4rwOKKk5yu0qJv0zTmHZmT9S34SGQ5JFOUKQ+QYUKsWS3LaIaZ25iBlliaMRn2619tyR8v2LrKXz+r2eYQGxU0ILKhh+hANtikQszvW8Y+LHsDbheAZQ5GIdFhKTWDT4flVTmZiWvRYUTSq8bWL+UCgEVzvw0IjW3x94UGsZZttt0XfGusbvCXGi8=
----
-
 # CHANGELOG ·《渡阴簿》正典体系
 
 > 记录正典文件的版本演进。规则：**先写 `RULINGS.md` 条目，再改 `NUMBERS.md`，再改 Bible 与引用处**；三处不同时改视为违规。
+
+## v3.3 ｜ 2026-11-22 ｜ AIGC 标识整改（程序层，正典事实零变动）
+
+**触发**：全仓库执行方案 D——分层声明与清理。体检发现 40 份文档头部带一枚从厂商文档抄来的 `ContentProducer` 占位编码（原始值见 `AIGC.md` 第一节），其中段是一串统一社会信用代码，属从厂商文档示例抄来的占位值，直接撞《标识办法》第十条「不得伪造标识」；且 YAML 嵌套映射不符合 GB 45438-2025 附录 E 的 JSON 字符串格式，任何检测工具都解析不出，属「看起来标了、实际没标」。
+
+- 动作：
+  - 裁决 `RULINGS.md`：新增 **R-030**（AIGC 显式标识不构成正典条文改动，事实级别：程序）。一次性豁免 V6 哈希中 L0-20 段的比对，后续同类整改直接引用本条。
+  - 删 `AIGC:` YAML 头 40 处，全仓库伪编码归零（含 `docs/legacy/` 3 篇，同时保留其旧尾注不动正文）。
+  - 47 篇文档统一文末显式标识（`docs/legacy/` 3 篇沿用原尾注、正文冻结；两篇法律文本与 `AIGC.md` 不加）：`> AI 生成初稿，人工裁校定稿。2026-11-22`，前后各留一空行。
+  - 新建仓库根 `AIGC.md`：定性（个人创作、私有仓库、非服务提供者）、内容分级与标识表、显式标识三规则、隐式标识为何不写、四阶段发布义务（public / itch.io·Steam / 境内上架 / 出版影视）、六条红线。
+  - `docs/ops/` 新增 `check_aigc.py`（C-1 伪编码 / C-2 伪头 / C-3 尾注缺失 / C-4 法律文本误标）与 `发布前AI标识检查清单.md`。
+  - `check_aigc.py` 的可见标识识别覆盖中英双语：中文文档用「AI 生成初稿，人工裁校定稿」，两份 README 的英文版用 `Drafted with AI assistance`，两种写法都能被 C-3 识别。
+  - README 中英双版改写第 238 / 241 / 243 行：删去「正典文件带 AIGC 元数据头」的失实陈述，补程序化生成豁免的边界与「不自造服务提供者编码」的说明。
+- **未动**：L0 二十条正文与断言 A-01—A-20；`NUMBERS.md` 任何数字；Bible 任何段落；`LICENSE`、`LICENSE-SCOPE.md`、`THIRD_PARTY_NOTICES.md` 三篇法律文本。
+- 校验结果：`check_canon.py` **BLOCKER 0 ｜ MAJOR 0 ｜ MINOR 1 ｜ PASS 44**（V6 显示「已登记变更：L0-20」，由 R-030 豁免；那 1 条 MINOR 是既有的「V2 代码校验跳过」）；`check_aigc.py` 四项全 OK。
 
 ## v3.2 ｜ 2026-11-21 ｜ 走脚另册（C 路线：1 本、11 格、第 12 格撕走）
 
@@ -95,4 +99,5 @@ AIGC:
 | `渡阴簿_设定总纲_World_Bible.md`（548 行，temp/backup） | **降为 L2 参考稿**，不再维护 |
 | `World_Bible_v1.md`（603 行，temp/backup） | **降为 L3 弃稿**，只归档 |
 | `渡阴簿_空的那一家_三版方案.md` | L1；三版并存（不三选一），裁定见统一设定 |
-*（内容由AI生成，仅供参考）*
+
+> AI 生成初稿，人工裁校定稿。2026-11-22

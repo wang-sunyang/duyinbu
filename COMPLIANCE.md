@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_7476f098e59a11f1bfe1525400dc9a98
-    ReservedCode1: mrljZLAEKp5Y5ZyO345VElxQ39HgrpqHe66ss0sCH+LHMKNZ3oSwDClCHiHYHcHkSnaxUUxhZeUWIm/g1TjAPzUWxWT64EXUnx/v4vNdRgFszcarsEc/o2lmTZGnQBQSlTCGT/MDP6yfFegFSBprKN5imn/V1c+DULAz+fP/jKPVsf6B1knzgAkwsvQ=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_7476f098e59a11f1bfe1525400dc9a98
-    ReservedCode2: mrljZLAEKp5Y5ZyO345VElxQ39HgrpqHe66ss0sCH+LHMKNZ3oSwDClCHiHYHcHkSnaxUUxhZeUWIm/g1TjAPzUWxWT64EXUnx/v4vNdRgFszcarsEc/o2lmTZGnQBQSlTCGT/MDP6yfFegFSBprKN5imn/V1c+DULAz+fP/jKPVsf6B1knzgAkwsvQ=
----
-
 # 合规状态与执行清单
 
 **English summary** — This repository ships **source code, documentation and offline build artifacts only**. The project has **not** obtained a Chinese game publication licence (版号) and is **not distributed in mainland China** in playable form. No hosted playable build is provided. All rituals depicted are fiction and cannot be performed. See §1 for the four current action items.
@@ -77,9 +66,11 @@ AIGC:
 
 - **做什么**：
   - AI 生成内容（立绘、海报、场景图）逐张加**显式标识**（画面内可感知的文字标注），并保留生成工具的**隐式元数据**（不清理、不二次压缩抹除）。依据《人工智能生成合成内容标识办法》，2025-09-01 施行。
+  - **文档侧（2026-11-22 完成，此后每个发布节点重跑）**：全仓库文字文档统一为**文末可见标识**（纯文本写在正文里，不放 HTML 注释），删除各文件头部抄自厂商文档示例的伪编码 YAML 段（其中含第三方统一社会信用代码，属伪造标识，必须清除）。总声明见仓库根 [`AIGC.md`](AIGC.md)，自检脚本 [`docs/ops/check_aigc.py`](docs/ops/check_aigc.py)，发布前动作清单 [`docs/ops/发布前AI标识检查清单.md`](docs/ops/发布前AI标识检查清单.md)。
+  - **法律文本不加 AI 标识**：`LICENSE`、`LICENSE-SCOPE.md`、`THIRD_PARTY_NOTICES.md` 三篇保持零改动，授权声明上不叠加生成标识。
   - 字体、照片、录音逐一确认来源与授权，无授权的删除替换。
 - **为什么**：AI 标识是新增的法定义务，不是可选项；未授权素材是随时可被投诉的硬伤，与版号问题相互独立。
-- **验收**：美术清单每项标注「来源 / 工具 / 授权状态 / 标识方式」；不存在来源不明素材。
+- **验收**：美术清单每项标注「来源 / 工具 / 授权状态 / 标识方式」；不存在来源不明素材；`python3 docs/ops/check_aigc.py` 四项（伪编码 / 伪头 / 尾注缺失 / 法律文本误标）零告警，`docs/canon/check_canon.py` 维持 `BLOCKER 0 ｜ MAJOR 0`。
 
 ---
 
@@ -90,6 +81,7 @@ AIGC:
 | 境内外网络可达性 | 季度 | itch.io 与推广渠道的可达状态会变，结论随之调整 |
 | Pages 站点污染 | 季度 | 两个已启用 Pages 的站点仓库（`*.github.io`）是否出现可玩 HTML，见 §1 ① 复核项 |
 | AIGC 标识规则 | 半年 | 标识办法仍在配套标准落地期，细则可能补充 |
+| AIGC 标识自检 | 每个发布节点 | `docs/ops/check_aigc.py` 四项必须全绿；新增文档同样要过，见发布前检查清单 |
 | 收入与税务 | 年度 | 爱发电仅收 6% 平台服务费、不代扣个税，需自行年度汇算申报 |
 | 赞助文案合规 | 每次改档位 | 只写「赞助/支持」，不出现「购买/解锁/获取内容」——打赏满额解锁属变相销售，会同时触发版号与经营性资质要求 |
 
@@ -114,4 +106,5 @@ AIGC:
 ---
 
 *最后更新：2026-11-21*
-*（内容由AI生成，仅供参考）*
+
+> AI 生成初稿，人工裁校定稿。2026-11-22

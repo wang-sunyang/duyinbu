@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_1a2154aae58d11f1bfe1525400dc9a98
-    ReservedCode1: sYOTxLsl65rwj73Pjf8dyCMeDi7V8FcN2mL6DEX5lSdUdK6Cz14gLqpZFmsSMwcnyfHFVWFJ5+CkWYqqj7BDJxIq7N/5RfxgRvTbkmCj4MYmDF+wrncMwK9Ib6D/Dv/cGX1X3oSfQocXGdeF3KVyBEtx8kNJAzS9WbzUzHqRYofblYSV/A0fFsRqbzk=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_1a2154aae58d11f1bfe1525400dc9a98
-    ReservedCode2: sYOTxLsl65rwj73Pjf8dyCMeDi7V8FcN2mL6DEX5lSdUdK6Cz14gLqpZFmsSMwcnyfHFVWFJ5+CkWYqqj7BDJxIq7N/5RfxgRvTbkmCj4MYmDF+wrncMwK9Ib6D/Dv/cGX1X3oSfQocXGdeF3KVyBEtx8kNJAzS9WbzUzHqRYofblYSV/A0fFsRqbzk=
----
-
 # Contributing to Duyinbu
 
 **Read this first. Three rules, in order of importance.**
@@ -203,4 +192,5 @@ Maintainers may close threads that cross these lines, without debate.
 ---
 
 *This document is deliberately short. Anything not covered here is probably not wanted — ask first, and the answer will usually be "yes, but smaller."*
-*（内容由AI生成，仅供参考）*
+
+> AI 生成初稿，人工裁校定稿。2026-11-22

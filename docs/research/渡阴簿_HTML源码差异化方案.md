@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_c1d89f38e58e11f1bfe1525400dc9a98
-    ReservedCode1: 2cm5KL10Jf9TgeB5FGDbhgN52oSNHR11cbt/S/YrHQlUYhMI+/q6ROEtpoFk8IS9fqr2IgWX32UyfCsGr5ZSi9DOXO4UywO5gaCDZ1Dxet5wAupSfJHDHuEkxvlLnlDgGQzPmY1l7PNKTCTEqnBJzkZD6OifQYFud9F5t5wIseawScp3Cw7eNH8upVw=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_c1d89f38e58e11f1bfe1525400dc9a98
-    ReservedCode2: 2cm5KL10Jf9TgeB5FGDbhgN52oSNHR11cbt/S/YrHQlUYhMI+/q6ROEtpoFk8IS9fqr2IgWX32UyfCsGr5ZSi9DOXO4UywO5gaCDZ1Dxet5wAupSfJHDHuEkxvlLnlDgGQzPmY1l7PNKTCTEqnBJzkZD6OifQYFud9F5t5wIseawScp3Cw7eNH8upVw=
----
-
 # 在 HTML 源码里打出差异化
 
 > 结论：**能，而且这是你最被低估的一块阵地。**
@@ -338,4 +327,5 @@ whosOnDuty('子')  → undefined（并打印「无人当值」）
 now()             → 已过 324 天，簿上慢 16 分 13 秒，当值酉时
 30 天漂移          → 90.0 秒（与设定一致）
 ```
-*（内容由AI生成，仅供参考）*
+
+> AI 生成初稿，人工裁校定稿。2026-11-22

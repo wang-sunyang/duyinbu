@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_1a9d3c7ce58d11f19db6525400638852
-    ReservedCode1: KMGH2DREoERT59zzGFrbuujza1/WOS6b2FJjlkijFsMkjbt+xBI7xqGk8lTW+S9EDLmEe62JQEfIXnkG6eA+VxfHtLqMD9KenT1QdCI8K5sUE9KMxgOE2Su2jN5Z/pIWVV3DJRbLXOVCYaxF4VBLMIUAp2WwGb8FakIP3/Jv6gDW2cU/3ICXJLwzqxQ=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_1a9d3c7ce58d11f19db6525400638852
-    ReservedCode2: KMGH2DREoERT59zzGFrbuujza1/WOS6b2FJjlkijFsMkjbt+xBI7xqGk8lTW+S9EDLmEe62JQEfIXnkG6eA+VxfHtLqMD9KenT1QdCI8K5sUE9KMxgOE2Su2jN5Z/pIWVV3DJRbLXOVCYaxF4VBLMIUAp2WwGb8FakIP3/Jv6gDW2cU/3ICXJLwzqxQ=
----
-
 # 参与《渡阴簿》开发
 
 **先读这三条，按重要性排序。**
@@ -203,4 +192,5 @@ node --check dist/index.html   # 或先抽出 script 段再校验
 ---
 
 *这份文档刻意写得很短。这里没写到的东西，大概都是不需要的——先问，答案通常是"可以，但请做得更小一点"。*
-*（内容由AI生成，仅供参考）*
+
+> AI 生成初稿，人工裁校定稿。2026-11-22

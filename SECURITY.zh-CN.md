@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_924b2f73e58d11f19db6525400638852
-    ReservedCode1: Q71c4NjNpbwXHULlgWkWnSZIsSP2GedrWqDXYEQjEwjybF4aHKscEihoeEYTOQXVGqP8oZBvMeSNOq8osuT/av0QhB6o+MfVdNM4W7hH6GAXve/gVEMPd+txxakD8u2VS/r9qPasPVwi1sJsvoukWwpV3qD9+2FbbNT/UKt3+e7E4ngynWkXJ1nSl3M=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_924b2f73e58d11f19db6525400638852
-    ReservedCode2: Q71c4NjNpbwXHULlgWkWnSZIsSP2GedrWqDXYEQjEwjybF4aHKscEihoeEYTOQXVGqP8oZBvMeSNOq8osuT/av0QhB6o+MfVdNM4W7hH6GAXve/gVEMPd+txxakD8u2VS/r9qPasPVwi1sJsvoukWwpV3qD9+2FbbNT/UKt3+e7E4ngynWkXJ1nSl3M=
----
-
 # 安全政策
 
 **《渡阴簿》/ Duyinbu: The Ferrying Ledger** —— 单文件浏览器游戏。
@@ -178,4 +167,5 @@ curl -sL https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js \
 ---
 
 *最后更新：2026-11-21*
-*（内容由AI生成，仅供参考）*
+
+> AI 生成初稿，人工裁校定稿。2026-11-22

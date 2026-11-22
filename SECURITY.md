@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_91ccbd12e58d11f1bfe1525400dc9a98
-    ReservedCode1: SffjlSyb9ZAS20a8yiUA0vYEvg4+7FFTVNxR4EjcN+5m5yl1KNXWsWCKMIAdll1wKYiXRVLZ03kcJVKrjCYkWvrkN8AV99zvNrO3sSoZW2GK/ZuqfX47bt/CiK1dW1hC6fz126hq8G/PZtHHsewPio7J014I2JEu/2/OthpmucbOgLV23VESZ4dfUaA=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_91ccbd12e58d11f1bfe1525400dc9a98
-    ReservedCode2: SffjlSyb9ZAS20a8yiUA0vYEvg4+7FFTVNxR4EjcN+5m5yl1KNXWsWCKMIAdll1wKYiXRVLZ03kcJVKrjCYkWvrkN8AV99zvNrO3sSoZW2GK/ZuqfX47bt/CiK1dW1hC6fz126hq8G/PZtHHsewPio7J014I2JEu/2/OthpmucbOgLV23VESZ4dfUaA=
----
-
 # Security Policy
 
 **Duyinbu / The Ferrying Ledger** — a single-file browser game.
@@ -178,4 +167,5 @@ Report by email, **not** in an issue — an issue describing the leak reproduces
 ---
 
 *Last updated: 2026-11-21*
-*（内容由AI生成，仅供参考）*
+
+> AI 生成初稿，人工裁校定稿。2026-11-22

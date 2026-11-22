@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_fc9d3ccbe58d11f19db6525400638852
-    ReservedCode1: iVKCVEcKsVCX1BJ3JlGx1Nxz4mdnBa7GEd88TFTQlVUrDpOc/KEUOHOpwSHNx6wujUjsZhwh/nYbWE8zBIjn8B3RMQOpC7aJiffDcYg71fK2UhkMw/GvbbGVXqu24O5/7uFfJjKjCr5RCFMaGVJdyVtNJWaCFlmggi7EVNHRGQfmmJz0Iu5BrFJIaXE=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_fc9d3ccbe58d11f19db6525400638852
-    ReservedCode2: iVKCVEcKsVCX1BJ3JlGx1Nxz4mdnBa7GEd88TFTQlVUrDpOc/KEUOHOpwSHNx6wujUjsZhwh/nYbWE8zBIjn8B3RMQOpC7aJiffDcYg71fK2UhkMw/GvbbGVXqu24O5/7uFfJjKjCr5RCFMaGVJdyVtNJWaCFlmggi7EVNHRGQfmmJz0Iu5BrFJIaXE=
----
-
 # 《渡阴簿》GitHub 差异化与关注度提升方案
 
 > 目标：**让一个单人独立项目的仓库，看起来像一支有组织的团队在做一件值得被记住的事。**
@@ -302,4 +291,5 @@ GitHub 只是终点之一。提前布局四个入口：
 > 你的武器不是代码质量，而是：一个能双击就玩的中国式恐怖游戏 + 一部写了千年的因果史 + 一个永远填不满的子时空位。
 > 
 > 把这三件事讲清楚，剩下的交给算法和人性的好奇心。
-*（内容由AI生成，仅供参考）*
+
+> AI 生成初稿，人工裁校定稿。2026-11-22

@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_d49c25bbe5d911f19db6525400638852
-    ReservedCode1: argMqopnw/tWNtIFfnBSuduR9J3keWfC047PVczBMBqqIPM6igZc194sNBkb57FiRfGQPrNwJMigC6UnoACmXQUtc9rinVsfgBoIaGoGcKJSJ5cMkQ0CpKHIKQgHC6Ke9nNeZJIllHJNdjFbEWOPTVThUKUiR1h2C8TxtrTivliWX6gVZFw1iGkUsig=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_d49c25bbe5d911f19db6525400638852
-    ReservedCode2: argMqopnw/tWNtIFfnBSuduR9J3keWfC047PVczBMBqqIPM6igZc194sNBkb57FiRfGQPrNwJMigC6UnoACmXQUtc9rinVsfgBoIaGoGcKJSJ5cMkQ0CpKHIKQgHC6Ke9nNeZJIllHJNdjFbEWOPTVThUKUiR1h2C8TxtrTivliWX6gVZFw1iGkUsig=
----
-
 # Saltline.html 浏览器实测报告
 
 - 目标：`http://127.0.0.1:8765/Saltline.html`（本地静态服务，单文件 3,552,524 bytes）
@@ -90,4 +79,5 @@ AIGC:
 - 桌面端可完整跑通（标题页 → Deploy → 第一人称 → 移动/开火），无 JS 崩溃，外部依赖（Google Fonts）全部可达
 - 画面精细度主要来自高模武器 + PBR 材质 + 反射探针 + 雨雾粒子，属于"近景堆精度、远景靠雾遮"的典型策略
 - 性能瓶颈：无 GPU 时 0.031 fps；移动端因缺 viewport meta 把像素量放大 6.4 倍，是移动端最可能的致命点
-*（内容由AI生成，仅供参考）*
+
+> AI 生成初稿，人工裁校定稿。2026-11-22

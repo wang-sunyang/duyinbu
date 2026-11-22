@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_be0bbf7be5be11f19db6525400638852
-    ReservedCode1: X6FLpwoXH73TBDhxZNXBlMK8Rkphk64W4BUrx3a2mj8I1/klSmNwLi23JWleECZDAwA2dqY/NLFeJVQGvV+ecLt0+/csB8Yz40APZ7gqFElUBPyHKacHGTNVflDEcH+t30M0uQn/+pS0i+6+soMRU7spMC6gnzZeMRIUJguPoQleSKHvbzs1F5rdD3w=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_be0bbf7be5be11f19db6525400638852
-    ReservedCode2: X6FLpwoXH73TBDhxZNXBlMK8Rkphk64W4BUrx3a2mj8I1/klSmNwLi23JWleECZDAwA2dqY/NLFeJVQGvV+ecLt0+/csB8Yz40APZ7gqFElUBPyHKacHGTNVflDEcH+t30M0uQn/+pS0i+6+soMRU7spMC6gnzZeMRIUJguPoQleSKHvbzs1F5rdD3w=
----
-
 # canon/ 使用说明（先读这一页）
 
 > 四层 canon 的落地目录。**冲突判定顺序：`NUMBERS.md` → `L0_铁律清单.md` → `宇宙运营架构.md` → Bible v2.1 → 三分册 → L2 → L3。**
@@ -29,7 +18,7 @@ AIGC:
 | `另册_存根.md` | **走脚另册（全系列唯一 1 本）**：11 格（第 12 格连纸撕走）、11 户印记各缺一笔、每部 ≤1 次「找第 12 格」 | L1 物件层 | 不可增第二本；不得补/找到第 12 格；不解释撕口与划痕 |
 | `NUMBERS.md` | 全部可核数字的唯一来源（60+ 项） | 数字权威 | 先写 RULINGS → 改本表 → 改引用处 |
 | `L0_铁律清单.md` | 20 条冻结铁律，带 A-01—A-20 断言 | L0 | 只能换作品，不能修 |
-| `RULINGS.md` | 29 条裁决日志（至 R-029）+ P-01—P-04 待决 | 裁决 | 只追加，不改写历史条目 |
+| `RULINGS.md` | 30 条裁决日志（至 R-030）+ P-01—P-04 待决 | 裁决 | 只追加，不改写历史条目 |
 | `登场清单.md` | 叙事层人物台账（29 人）与降级清单 | L1 | 加人前先查配额 |
 | `渡阴簿_设定总纲_World_Bible_v2.0.md` | 权威散文文本（**内容 v2.1**，543 行；文件名保留 v2.0 以免断引用） | L1 | 新增设定须找到归属章节 |
 | `分册/时间轴与人物_分册.md` | 年表、阶段、谱系、人物档案 | L1 | 数字回指 NUMBERS |
@@ -79,4 +68,5 @@ DUYINBU_CODE=/path/to/index.html python3 check_canon.py
 1. 不许为了让脚本变绿而改铁律或补 `case '子'`。
 2. 不许在本目录之外另建"第二份数字"。
 3. 不许删条目——只能降级（L0 不许降，只能换作品）。
-*（内容由AI生成，仅供参考）*
+
+> AI 生成初稿，人工裁校定稿。2026-11-22

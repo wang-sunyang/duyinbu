@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_76e74d1ce56f11f1bfe1525400dc9a98
-    ReservedCode1: Pp29EUVIXbPG1627spdy/525Hp8te6EA4Pce2JEJWi/7VEZuXintaM0kz+Su0OdxhoKEnWbaL8guFgFcqWQX9F1P0kT9oif8JsH5XbJ9dzUOdr5vb29Cg7w2s98iZh41P53jr7Oc/EQthNAU2AvpiEvamfFONSAggR1CtH80+NaQhi+bNBnFxGoa3Bk=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_76e74d1ce56f11f1bfe1525400dc9a98
-    ReservedCode2: Pp29EUVIXbPG1627spdy/525Hp8te6EA4Pce2JEJWi/7VEZuXintaM0kz+Su0OdxhoKEnWbaL8guFgFcqWQX9F1P0kT9oif8JsH5XbJ9dzUOdr5vb29Cg7w2s98iZh41P53jr7Oc/EQthNAU2AvpiEvamfFONSAggR1CtH80+NaQhi+bNBnFxGoa3Bk=
----
-
 # 《渡阴簿》GitHub 开源方案研究报告
 
 > 研究对象：独立开发者（单人）将 Three.js 单文件网页恐怖游戏 + 系列剧本大纲一并开源到 GitHub 的最佳实践组合
@@ -211,4 +200,5 @@ duyinbu/
 10. hqwc.cn / blog.csdn.net/weixin_31961675 — Three.js 项目目录结构实践
 11. sast.gov.cn（上海市科协·柯律师信箱，北京大成(上海)律所答复）— 开源不等于放弃著作权、可依协议追责
 12. madgercoin.com — 公开 World Bible 作为版本化协作 canon 的实践
-*（内容由AI生成，仅供参考）*
+
+> AI 生成初稿，人工裁校定稿。2026-11-22

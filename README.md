@@ -22,7 +22,19 @@ The day a name is struck through, that person dies.
 
 Every chapter gives a complete, rational explanation for what happened. Every chapter also leaves behind one nail that the explanation cannot hold. Five nails, five chapters, one answer — and the answer is still not spoken aloud at the end of chapter five.
 
-This repository is the workshop: the playable demo, the engine notes, and the written world underneath it.
+This repository is the workshop: the playable demo, the engine notes, and the parts of the world bible that are safe to publish.
+
+---
+
+## What it is about
+
+The series states its position plainly: **what it criticises is the marriage system under patriarchy.** Not the women that system consumed, and not any one person or generation that carried it out.
+
+Ghost marriage, the clan rule that keeps daughters out of the genealogy, a daughter's life and death folded into a single entry in the accounts — in this work none of these are decorative folklore. They are the mechanism. Each chapter asks the same question in a different costume: **why is it always the daughter?** The answer is not a ghost. The answer is a rule that was written down, copied out, audited year after year, and never once questioned.
+
+Two things this series does not do. **It does not turn women into symbols of suffering** — every woman in the ledger had a will of her own, and the story states what she wanted before it states what was done to her. **It does not offer moral consolation** — the ending does not punish the guilty or reward the good; it leaves behind only "one more person short."
+
+The target is the rulebook. Rules are written by people, which means people can take them apart.
 
 ---
 
@@ -205,6 +217,8 @@ There is exactly one form of the playable thing: **an offline archive**.
 | **Sole entry point** | `duyinbu-<version>.zip` on the Releases page. Unzip, double-click `index.html`, open it in a local browser |
 | **Repository contents** | Docs and licences only; no HTML in the trunk. The playable file exists only inside the release archive |
 | **Not done** | No GitHub Pages; no hosted playable URL; no "click and play" build hosted on any platform |
+
+The first release archive ships with the phase-one demo. Until then there is no playable form in this repository: no "take a quick look" link is parked here in advance.
 | **Mainland China** | No playable form (see above) |
 
 Offline delivery is not a gesture, it is isolation. A page that a URL can open turns a source repository into an online publication — and when the form changes, so does every rule that applies to it.
@@ -235,10 +249,10 @@ What this does, and what it does not do:
 | Textures, materials, scene | Generated procedurally in code (`CanvasTexture`) — **not** model output | — |
 | Sound and ambience | Synthesised at runtime with the Web Audio API, no samples | — |
 | Key art, posters, promo images (published outside this repo) | Generative model output, hand-retouched | Visible in-image label; tool-written metadata retained, not stripped, not erased by re-compression |
-| Written documents in `docs/` | Drafted with AI assistance, then reviewed, corrected and ruled on by hand | The canon files carry AIGC metadata headers; the ruling log records every change |
+| Written documents in `docs/` | Drafted with AI assistance, then reviewed, corrected and ruled on by hand | Visible label in plain text at the end of each file — not an HTML comment; no fabricated content-producer codes |
 | Typefaces | System fonts, not redistributed | See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) |
 
-Under the Measures for Labeling AI-Generated Synthetic Content (in force 2025-09-01), AI-made art ships with a visible label and unwashed metadata. The demo's visuals and audio are generated live by code, so they are not AIGC and there is no metadata to wash. The written canon is a different case and is labelled as such: machine-drafted, human-ruled. Unlicensed assets do not enter this repository; anything of doubtful origin is removed and replaced.
+Under the Measures for Labeling AI-Generated Synthetic Content (in force 2025-09-01), AI-made art ships with a visible label and unwashed metadata. The demo's visuals and audio are generated live by code, so they are not AIGC and there is no metadata to wash. The written documents are a different case and are labelled as such: machine-drafted, human-ruled, each carrying one visible mark at the end of the file. No service-provider identifier code is invented for them — this is personal creative work, not a service offering. Unlicensed assets do not enter this repository; anything of doubtful origin is removed and replaced.
 
 ---
 
@@ -281,3 +295,7 @@ If you want to change something in `docs/canon/`, read [`docs/canon/README.md`](
 ## A note on the source
 
 This repository accepts contributions under the licences above. By opening a pull request you agree your contribution may be distributed under them.
+
+---
+
+> Drafted with AI assistance, reviewed and ruled on by hand. 2026-11-22
