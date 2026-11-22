@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_1e0698f0e65811f1bfe1525400dc9a98
-    ReservedCode1: XdXZlrnV9kkGlbsG91DfZrssfUxzzU+L7F31dgM7e6qM3tX67Ck+YZpP5ttmgOxuDgphcF5DNB7Bs6X9boEDwUhs0bfzAp1RtjkRIOy5BlK5TwqFDhLcxBh+sjQeav9OQYJMI+os4B4fRW+zYEDdvzPMvR7pHmLDVjODOsRH+vTBXKOvj2FpnjhOGzY=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_1e0698f0e65811f1bfe1525400dc9a98
-    ReservedCode2: XdXZlrnV9kkGlbsG91DfZrssfUxzzU+L7F31dgM7e6qM3tX67Ck+YZpP5ttmgOxuDgphcF5DNB7Bs6X9boEDwUhs0bfzAp1RtjkRIOy5BlK5TwqFDhLcxBh+sjQeav9OQYJMI+os4B4fRW+zYEDdvzPMvR7pHmLDVjODOsRH+vTBXKOvj2FpnjhOGzY=
----
-
 # AIGC 披露 · 本仓库哪些东西是 AI 参与的
 
 > 这一页只回答一件事：**这个仓库里，哪些内容有 AI 参与，参与到什么程度，怎么标。**
@@ -107,5 +96,5 @@ GB 45438-2025 附录 E 对隐式标识的格式要求是：字段值为被引号
 
 | 日期 | 变更 |
 |---|---|
-| 2026-11-22 | 移除 40 份文档的伪编码 YAML 头；47 篇文档统一文末显式标识（`docs/legacy/` 3 篇沿用原尾注，两篇法律文本与本页不加）；新建本页；修正 README 中"正典文件带 AIGC 元数据头"的失实陈述 |
-*（内容由AI生成，仅供参考）*
+| 2026-11-22 | 移除 37 份文档的伪编码 YAML 头；47 篇文档统一文末显式标识（`docs/legacy/` 3 篇沿用原尾注，两篇法律文本与本页不加）；新建本页；修正 README 中"正典文件带 AIGC 元数据头"的失实陈述 |
+| 2026-11-22 | 修正 `check_aigc.py` 两处漏检：C-1 误将整个 `docs/ops/` 目录排除、C-2 正则不匹配缩进式 YAML；补清漏网 3 处伪头（本页、`docs/ops/发布前AI标识检查清单.md`、`docs/ops/渡阴簿_对外传播风险提示.md`）与 3 处重复旧尾注 |
