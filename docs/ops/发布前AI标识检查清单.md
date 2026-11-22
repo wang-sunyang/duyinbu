@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: c89c46a52b1993ff8b79dee75a9eac4a_1e76a7ece65811f1bfe1525400dc9a98
-    ReservedCode1: 9i63x3hNGMSoISPGOZ//M5QFhuuma7Y10X9gglQYWQtQ+2B2NSN9PahWL0s0Xaut5iTGG1hfmjyebcexX9VW51dJu6pvlTU7nGNc74gXwICwxMUxmUt42sGo0zGMW9q4UBZwgM8lJJa6fD6CYz041QQC4eech1ImtdEFdz+Q18fsSd7ZHZtzmdeODgI=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: c89c46a52b1993ff8b79dee75a9eac4a_1e76a7ece65811f1bfe1525400dc9a98
-    ReservedCode2: 9i63x3hNGMSoISPGOZ//M5QFhuuma7Y10X9gglQYWQtQ+2B2NSN9PahWL0s0Xaut5iTGG1hfmjyebcexX9VW51dJu6pvlTU7nGNc74gXwICwxMUxmUt42sGo0zGMW9q4UBZwgM8lJJa6fD6CYz041QQC4eech1ImtdEFdz+Q18fsSd7ZHZtzmdeODgI=
----
-
 # 发布前 AI 标识检查清单
 
 > 不是一次性任务，是**每个发布节点**都要重跑一遍的动作清单。
@@ -96,4 +85,3 @@ python3 docs/ops/check_aigc.py
 
 ---
 > AI 生成初稿，人工裁校定稿。2026-11-22
-*（内容由AI生成，仅供参考）*
