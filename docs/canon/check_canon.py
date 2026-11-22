@@ -414,6 +414,33 @@ def v11_handwriting(numbers_text, rulings_text):
     else:
         add("PASS", "V11-6 成因未说破", "只陈述一模一样，不解释")
 
+    # V11-7 落笔人＝坐进那一格（结构与裁决同构）
+    # (a) 结局段落下那一笔的人必须是孙见山，不得改由老人／何家人代笔
+    seg = ""
+    if ok_main:
+        i = main_out.find(k855)
+        seg = main_out[max(0, i - 400):i]
+    writer_ok = ("孙见山" in seg) and ("在订单上写" in seg)
+    other = re.findall(r"(老人|何锦堂|何家[^\s，。、]{0,4})[^\n。]{0,8}?(?:在订单上写|写下)", seg)
+    other = [w for w in other if w not in ("孙见山",)]
+    # (b) 停笔格口径与「笔迹属格不属人」须同时在位，否则结构无从对上
+    grid_ok = ("第十一格" in (rulings_text or "")) and ("R-029" in (rulings_text or ""))
+    belong_ok = "不属人" in (numbers_text or "")
+    if writer_ok and not other and grid_ok and belong_ok:
+        add("PASS", "V11-7 落笔人＝坐进那一格",
+            "结局由孙见山落笔；孙阿六第十一格停笔在案，笔迹属格不属人")
+    else:
+        parts = []
+        if not writer_ok:
+            parts.append("结局段落笔人未见孙见山")
+        if other:
+            parts.append("落笔人被改写：%s" % "、".join(sorted(set(other))[:2]))
+        if not grid_ok:
+            parts.append("RULINGS 缺「第十一格停笔」或 R-029 分工")
+        if not belong_ok:
+            parts.append("NUMBERS 缺「笔迹属格不属人」")
+        add("MAJOR", "V11-7 落笔人结构断裂", "；".join(parts))
+
 
 # ---------- V8：宇宙层完整性（R-027） ----------
 FAM_ORDER = ["孙", "何", "柳", "邓", "陈", "马", "刘", "鲍", "梁", "韦", "胡", "空"]
