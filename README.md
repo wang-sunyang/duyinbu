@@ -4,7 +4,7 @@
 
 > *The ledger that ferries souls across the underworld.*
 
-A Chinese folk-horror game series. One HTML file, zero external assets, opens in a browser and plays.
+A Chinese folk-horror game of five chapters. One HTML file, zero external assets, opens in a browser and plays. **The game ends; the ledger does not.**
 
 > **Status and scope.** This repository publishes **source, documentation and offline build artifacts only**. The project has **not** obtained a Chinese game publication licence (版号) and is **not distributed in mainland China** in playable form. No hosted playable build is provided — GitHub Pages is deliberately not enabled. Everything depicted is fiction: the rituals, talismans and incantations in this work are invented for the story, cannot be performed, and should not be imitated.
 >
@@ -16,7 +16,7 @@ A Chinese folk-horror game series. One HTML file, zero external assets, opens in
 
 A paper-effigy shop sells what the living burn for the dead. Nobody ever asks what the dead want with it.
 
-`Duyinbu` (渡阴簿) is a five-chapter narrative horror series set across the mountain towns of Hunan and Hubei. At its centre is an object: a thread-bound ledger bound in yellow paper, untitled on the cover, written in vertical ink. It does not record the dead. It records **people who are not dead yet** — one name per page, and beneath each name three lines: birthplace, birth hour, and **"what is owed."**
+`Duyinbu` (渡阴簿) is a five-chapter narrative horror game set across the mountain towns of Hunan and Hubei. At its centre is an object: a thread-bound ledger bound in yellow paper, untitled on the cover, written in vertical ink. It does not record the dead. It records **people who are not dead yet** — one name per page, and beneath each name three lines: birthplace, birth hour, and **"what is owed."**
 
 The day a name is struck through, that person dies.
 
@@ -28,11 +28,11 @@ This repository is the workshop: the playable demo, the engine notes, and the pa
 
 ## What it is about
 
-The series states its position plainly: **what it criticises is the marriage system under patriarchy.** Not the women that system consumed, and not any one person or generation that carried it out.
+The work states its position plainly: **what it criticises is the marriage system under patriarchy.** Not the women that system consumed, and not any one person or generation that carried it out.
 
 Ghost marriage, the clan rule that keeps daughters out of the genealogy, a daughter's life and death folded into a single entry in the accounts — in this work none of these are decorative folklore. They are the mechanism. Each chapter asks the same question in a different costume: **why is it always the daughter?** The answer is not a ghost. The answer is a rule that was written down, copied out, audited year after year, and never once questioned.
 
-Two things this series does not do. **It does not turn women into symbols of suffering** — every woman in the ledger had a will of her own, and the story states what she wanted before it states what was done to her. **It does not offer moral consolation** — the ending does not punish the guilty or reward the good; it leaves behind only "one more person short."
+Two things this work does not do. **It does not turn women into symbols of suffering** — every woman in the ledger had a will of her own, and the story states what she wanted before it states what was done to her. **It does not offer moral consolation** — the ending does not punish the guilty or reward the good; it leaves behind only "one more person short."
 
 The target is the rulebook. Rules are written by people, which means people can take them apart.
 
@@ -48,7 +48,7 @@ The target is the rulebook. Rules are written by people, which means people can 
 - Three.js r149 loaded from CDN (so the very first load needs a network connection)
 - Desktop: mouse + keyboard. Mobile: on-screen touch controls
 
-> The demo is playable but the series is unfinished. Expect placeholder audio and rough edges.
+> The demo is playable; the remaining chapters are still in script. Expect placeholder audio and rough edges.
 
 ---
 
@@ -155,7 +155,7 @@ The docs are the opposite case and are published in the trunk on purpose: a docu
 
 ## Roadmap
 
-### The series
+### Chapters
 
 | # | Chapter | Period | Setting | Motif |
 |---|---|---|---|---|
@@ -195,7 +195,7 @@ Links will be filled in here as each page goes live. No page is being promoted b
 
 ## Publication status
 
-**One track, for now.** The series is developed and distributed as one work. Nothing in its core is adjusted for approval, and there is no alternative edition in progress.
+**One track, for now.** One work, five chapters, developed and distributed as a single release. Nothing in its core is adjusted for approval, and there is no alternative edition in progress. **The book closes; the ledger page does not.**
 
 | | |
 |---|---|
@@ -262,7 +262,7 @@ This project is **path-based dual-licensed**, because code and story have opposi
 
 - **Code** — `index.html` and everything executable in it: **AGPL-3.0**. If you modify it and let people interact with it over a network, you must offer those users the source.
 - **Narrative and docs** — story outlines, world bible, design notes, everything under `docs/`: **CC BY-NC-SA 4.0**. Share and adapt freely, no commercial use, derivatives under the same licence.
-- **Name and series marks** — `渡阴簿` / `Duyinbu` and the series identity remain all rights reserved. Fork the code, don't ship it under this name.
+- **Name and world marks** — `渡阴簿` / `Duyinbu` and the Duyinbu world remain all rights reserved. Fork the code, don't ship it under this name.
 
 See [LICENSE-SCOPE.md](LICENSE-SCOPE.md) for the exact path-by-path split.
 
@@ -286,7 +286,7 @@ Commercial licensing enquiries: open an issue.
 
 This is a one-person project with an open door. Bug reports, typo fixes, rendering oddities on your device, and translation corrections are all welcome.
 
-Before a large pull request, open an issue first — the series is tightly plotted and some changes will conflict with later chapters. I would rather say no early than unwind it later.
+Before a large pull request, open an issue first — the work is tightly plotted and some changes will conflict with later chapters. I would rather say no early than unwind it later.
 
 If you want to change something in `docs/canon/`, read [`docs/canon/README.md`](docs/canon/README.md) first. The canon has an order of operations, and a patch that skips it will be sent back.
 

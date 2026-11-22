@@ -12,7 +12,7 @@ If those three are fine with you, everything below is details.
 
 ## What this repository is
 
-`duyinbu` is a **portfolio-first** project: a playable single-file demo and a bounded slice of the public world-building for *Duyinbu: The Ferrying Ledger*, a Chinese folk-horror series in development by one person.
+`duyinbu` is a **portfolio-first** project: a playable single-file demo and a bounded slice of the public world-building for *Duyinbu: The Ferrying Ledger*, a five-chapter Chinese folk-horror game in development by one person.
 
 It is:
 
@@ -55,7 +55,7 @@ This list is not negotiable, and PRs in these categories are closed without exte
 - **External asset files.** Textures must stay procedural (`CanvasTexture`); audio must stay synthesised (Web Audio API). Do not add `.png`, `.mp3`, `.glb`, fonts, or sprite sheets.
 - **Reskins, forks-for-redistribution, or "remastered" versions.** Forking for personal learning is fine. Publishing a derivative game is not.
 - **AI-generated art, audio, or text.** Provenance cannot be verified, and this project's value rests on authored material.
-- **Real place names or real people.** All toponyms in this series are invented. Do not "correct" them to real locations.
+- **Real place names or real people.** All toponyms in this work are invented. Do not "correct" them to real locations.
 
 ---
 
@@ -81,7 +81,7 @@ This is a browser game, so players receive a full copy of the JavaScript. AGPL-3
 
 ## Spoiler policy
 
-This is the section that matters most. The series is built on a fixed ending and a fixed set of reveals. A single leaked sentence can destroy a reader's first experience, and there is no way to un-leak it.
+This is the section that matters most. The work is built on a fixed ending and a fixed set of reveals. A single leaked sentence can destroy a reader's first experience, and there is no way to un-leak it.
 
 ### Directory separation
 

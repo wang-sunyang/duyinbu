@@ -154,7 +154,7 @@ This project is easy to clone. If you find a site selling it, paywalling it, pac
 
 ## Spoiler leaks
 
-Not a vulnerability in the technical sense, but the highest-severity damage this project can take. The series is built on a fixed set of reveals that cannot be un-revealed.
+Not a vulnerability in the technical sense, but the highest-severity damage this project can take. The work is built on a fixed set of reveals that cannot be un-revealed.
 
 Treat these as reportable:
 
