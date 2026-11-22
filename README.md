@@ -89,7 +89,7 @@ Everything written down lives in [`docs/`](docs/README.md) — one index, six fo
 |---|---|
 | [`docs/canon/`](docs/canon/README.md) | **The canon.** Four layers, version **v3.2**: iron laws, the number registry, the ruling log, the world bible, three fascicles — plus the script that checks them |
 | [`docs/story/`](docs/story/) | The five-chapter outline, the thousand-year cut with full character files, one standalone five-scene unit |
-| [`docs/design/`](docs/design/) | The twelve-house matrix, the twelve-hour duty rota, the walking-men branch, the house that stays empty, the art spec |
+| [`docs/design/`](docs/design/) | The twelve-house matrix, the twelve-hour duty rota, the walking-men branch, the house that stays empty, the art spec, and the cross-media horror design reference |
 | [`docs/research/`](docs/research/) | Folklore sourcing, genre positioning, regional expansion, compliance, repository strategy, one browser benchmark |
 | [`docs/ops/`](docs/ops/) | How the canon was stabilised, the universe conversion, the expansion formula, the four-week acceptance run |
 | [`docs/legacy/`](docs/legacy/) | Superseded drafts. Read-only, kept on purpose |
