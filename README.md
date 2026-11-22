@@ -42,7 +42,7 @@ The target is the rulebook. Rules are written by people, which means people can 
 
 **Fastest way** — download `index.html` from Releases and double-click it. No build step, no server, no install. It runs offline.
 
-**There is no hosted build.** GitHub Pages is deliberately not enabled and no online playable link is published anywhere. Download the file, run it locally. An itch.io page for overseas distribution will host a **download**, not an in-browser build. See [COMPLIANCE.md](COMPLIANCE.md) for why.
+**There is no hosted build.** No in-browser playable build is published anywhere, and GitHub Pages is not enabled — playable files are distributed only as Release downloads, run locally. An itch.io page for overseas distribution will host a **download**, not an in-browser build. See [COMPLIANCE.md](COMPLIANCE.md) for the distribution scope and open items.
 
 - Single file, ~38 KB, no external asset dependency
 - Three.js r149 loaded from CDN (so the very first load needs a network connection)
@@ -165,7 +165,7 @@ The docs are the opposite case and are published in the trunk on purpose: a docu
 | 4 | *Homecoming* | 1993 + present | Bailuoji | corpse driving / mortuary / mass graves |
 | 5 | *The Ancestral Hall* | present + century flashbacks | Chenzhong City | clan law / false god / spirit mediums |
 
-All place names are fictional. Any resemblance to real locations is coincidental.
+All place names are fictional. Any resemblance to real locations is coincidental. **The column lists motifs, not selling points: all five chapters point at the same ledger.**
 
 ### Project milestones
 
