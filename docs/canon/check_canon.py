@@ -141,8 +141,9 @@ def v1_v2(numbers, code_text, code_name):
 
     cases, n_case, has_default, has_zi = parse_code_cases(code_text)
     if code_text is None:
-        add("MINOR", "V2 代码校验跳过",
-            "仓库主干不含游戏源码（可玩文件只随 Release 发布）；用 --code <解包后的 index.html> 可复跑 case/default 比对")
+        if not _CODE_ARG:
+            add("MINOR", "V2 代码校验跳过",
+                "仓库主干不含游戏源码（可玩文件只随 Release 发布）；用 --code <解包后的 index.html> 可复跑 case/default 比对")
         return table, {}
     add("PASS" if n_case == 11 else "BLOCKER", "V2 case 计数",
         "%s 中 case 数 = %d，应为 11" % (code_name, n_case))
@@ -657,7 +658,11 @@ def main():
             code_text, code_name = t, os.path.basename(p)
             break
     if code_text is None:
-        pass  # V1/V2 的代码比对由 v1_v2 自身记为 MINOR 跳过，不阻断
+        if _CODE_ARG:
+            add("MINOR", "V2 --code 未命中",
+                "已指定 `%s`，但其中无 `case '丑'`，未参与代码比对；确认传入的是解包后的 index.html"
+                % os.path.basename(_CODE_ARG))
+        # 未指定 --code 时，V1/V2 的代码比对由 v1_v2 自身记为 MINOR 跳过，不阻断
 
     table, cases = v1_v2(numbers, code_text, code_name)
     total, per_fam, n_down = v3_quota(roster)
@@ -691,7 +696,8 @@ def main():
     lines.append("# 《渡阴簿》· 首份矛盾清单")
     lines.append("")
     lines.append("> 由 `check_canon.py` 自动生成 ｜ %s" % now)
-    lines.append("> 输入：`NUMBERS.md`、`L0_铁律清单.md`、`RULINGS.md`、`World_Bible_v2.0`、`登场清单.md`、三分册、`%s`、对外文本 %d 份" % (code_name or "-", n_scan))
+    lines.append("> 输入：`NUMBERS.md`、`L0_铁律清单.md`、`RULINGS.md`、`World_Bible_v2.0`、`登场清单.md`、三分册、%s、对外文本 %d 份"
+                 % ("`%s`" % code_name if code_name else "可玩 HTML（主干不含，随 Release 发布）", n_scan))
     lines.append("> **结论：BLOCKER %d ｜ MAJOR %d ｜ MINOR %d ｜ PASS %d**" % (cnt["BLOCKER"], cnt["MAJOR"], cnt["MINOR"], cnt["PASS"]))
     lines.append("")
     lines.append("## 一、统计口径")
@@ -699,7 +705,11 @@ def main():
     lines.append("| 指标 | 值 |")
     lines.append("|---|---|")
     lines.append("| 轮值表行数（NUMBERS） | %d |" % len(table))
-    lines.append("| 代码 case 数 | %d |" % len(cases))
+    if cases:
+        lines.append("| 代码 case 数 | %d |" % len(cases))
+    else:
+        lines.append("| 代码 case 数 | —（主干不含源码，随 Release 附件用 `--code` 复跑） |")
+        lines.append("| 代码 case 基线 | 11 / 12 时辰（2026-11-21 含源码快照；缺「子」属设定，非缺陷） |")
     lines.append("| 叙事层有名有姓 | %d |" % total)
     lines.append("| 降级档案人物 | %d |" % n_down)
     lines.append("| L0 铁律 | %d 条 |" % n_l0)
