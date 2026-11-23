@@ -63,8 +63,8 @@
 |---|---|---|
 | A | **不评估** | 私有仓。`v0.1.0` 于 2026-11-21 发布正式 release（含 `duyinbu-v0.1.0.zip`），但私有仓的发行版不算公开可获取；在此之前 A 无法成立。 |
 | B | **未达** | 0 个 issue、0 个 PR。没有任何外部贡献进入过链路。 |
-| C | **未达** | 已达. `GOVERNANCE.md`、`TRADEMARK.md`、`AUTHORS.md` 与 `.github/CODEOWNERS` 四件均在盘。分支保护未启用：本仓为私有仓，免费计划不支持，需升级计划或转为公开后补做。 |
-| D | **未达** | 已达. `AUTHORS.md` 以个人名义署名著作权人；`TRADEMARK.md` 声明商标归个人、组织仅获授权。`LICENSE` 仍为 AGPL-3.0 全文，著作权声明以 `AUTHORS.md` 为准。 |
+| C | **已达** | `GOVERNANCE.md`、`TRADEMARK.md`、`AUTHORS.md`、`.github/CODEOWNERS` 四件均在盘。分支保护未启用：本仓为私有仓，免费计划不支持，需升级计划或转公开后补做。 |
+| D | **已达** | `AUTHORS.md` 以个人名义署名著作权人，`TRADEMARK.md` 声明商标归个人、组织仅获授权；`LICENSE` 为 AGPL-3.0 全文，著作权声明以 `AUTHORS.md` 为准。 |
 
 本文件的存在只部分满足 C，不满足其他任何一条。它不宣告迁移意图，也不给任何人新增权利。
 
