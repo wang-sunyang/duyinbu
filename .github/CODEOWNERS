@@ -1,0 +1,29 @@
+# CODEOWNERS — every path resolves to the sole copyright holder.
+# Default: nothing merges without review from @wang-sunyang.
+
+*       @wang-sunyang
+
+# Single-file game build
+/index.html       @wang-sunyang
+
+# Canon: world bible, story, script — locked, no direct edits
+/docs/canon/      @wang-sunyang
+/docs/story/      @wang-sunyang
+
+# Design and research require founder review
+/docs/design/     @wang-sunyang
+/docs/research/   @wang-sunyang
+/docs/ops/        @wang-sunyang
+
+# Third-party licence texts must not be edited casually
+/LICENSES/        @wang-sunyang
+/THIRD_PARTY_NOTICES.md @wang-sunyang
+
+# Governance and legal surface
+/GOVERNANCE.md    @wang-sunyang
+/LICENSE-SCOPE.md @wang-sunyang
+/TRADEMARK.md     @wang-sunyang
+/AUTHORS.md       @wang-sunyang
+/COMPLIANCE.md    @wang-sunyang
+/SECURITY.md      @wang-sunyang
+/.github/         @wang-sunyang
