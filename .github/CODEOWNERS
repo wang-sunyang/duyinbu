@@ -3,9 +3,7 @@
 
 *       @wang-sunyang
 
-# Single-file game build
-/index.html       @wang-sunyang
-
+# Playable build lives in release archives, not in the tree.
 # Canon: world bible, story, script — locked, no direct edits
 /docs/canon/      @wang-sunyang
 /docs/story/      @wang-sunyang
