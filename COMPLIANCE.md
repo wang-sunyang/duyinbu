@@ -41,7 +41,7 @@
   - `GET /repos/wang-sunyang/duyinbu/git/trees/main?recursive=1` → 8 个 blob，`.html` / `.htm` 命中数为 0。
   - `GET /repos/wang-sunyang/duyinbu/pages` → `404 Not Found`。GitHub 对「未启用 Pages」的仓库在该端点返回 Not Found，而非权限错误；已用同 token 对两个已启用站点做对照，均返回 `200`（`build_type=legacy`，`source=main:/`），证明 404 表示「无站点」而非「无权限」。
   - 可复现：把两处查询重跑一遍即可复核，不依赖截图。
-- **已执行的硬隔离**：公开仓库中的 HTML 会被第三方预览服务（htmlpreview、statically、jsDelivr 等）用一条 raw 地址渲染成可玩页面，本项目不控制这些服务，也拦不住。声明只能做事后抗辩。因此 `index.html` 已移出版本库主干，改为 Release 附件（`duyinbu-<版本>.zip`）提供，仓库只保留说明、文档与许可。压缩包内是未压缩、未混淆的原样源码，AGPL 的源码可得性义务由该附件满足。
+- **已执行的硬隔离**：公开仓库中的 HTML 会被第三方预览服务（htmlpreview、statically、jsDelivr 等）用一条 raw 地址渲染成可玩页面，本项目不控制这些服务，也拦不住。声明只能做事后抗辩。因此 `index.html` 已移出版本库主干，改为 Release 附件（`duyinbu-<版本>.zip`）提供，仓库只保留说明、文档与许可。压缩包内是未压缩、未混淆的原样源码；发行包本身按保留所有权利处理，不随仓库许可一并授出。
 - **剩余注意**：Release 附件同样可能被第三方下载后另行托管。区别在于项目方不再提供一个稳定、可被预览服务直接抓取的渲染入口，也不在任何物料中指向在线可玩形态。
 - **复核项：同账号下已启用 Pages 的站点（新增，2026-11-21）**：`wang-sunyang/wang-sunyang.github.io` 与 `nightglean/nightglean.github.io` 两个仓库均已启用 Pages（`build_type=legacy`，发布源为 `main` 分支根目录）。这意味着存在一条比「转公开 + 开 Pages」更省事得多的泄漏路径——把可玩文件放进这两个仓库的任意子目录，`https://<user>.github.io/duyinbu/` 立即成为在线可玩页面，无需新建仓库、无需开启 Pages、无需任何设置变更。
   - 硬约束：可玩 HTML 不得进入这两个站点仓库的任何路径，包括 `posts/`、测试目录、草稿目录。

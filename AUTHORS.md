@@ -10,7 +10,7 @@ employer or client, current or future.
 - Contact: nightglean@foxmail.com
 
 Copyright (c) 2026 Wang Sunyang. All rights reserved except as expressly granted in
-`LICENSE (AGPL-3.0-only)`.
+`LICENSE (MIT, code only)` and `LICENSE-SCOPE.md`.
 
 ## Authors
 
@@ -34,3 +34,7 @@ other document, README sentence, or organisational page can override them.
 
 Moving this repository into an organisation does not change the copyright holder.
 The organisation holds no ownership; it hosts and uses the work under permission.
+
+---
+
+> AI 生成初稿，人工裁校定稿。2026-12-03

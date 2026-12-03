@@ -65,7 +65,7 @@ This repository uses **path-based dual licensing**. See `LICENSE-SCOPE.md` for t
 
 | Path | Licence |
 |---|---|
-| Code (`*.html`, `*.js`, `src/`) | **AGPL-3.0** |
+| Code (`*.html`, `*.js`, `src/`) | **MIT** |
 | Narrative, documentation, world-building (`docs/`, `*.md` prose) | **CC BY-NC-SA 4.0** |
 | Third-party components | See `THIRD_PARTY_NOTICES.md` |
 
@@ -73,9 +73,9 @@ This repository uses **path-based dual licensing**. See `LICENSE-SCOPE.md` for t
 
 If you cannot agree to that, please open an issue describing the change instead of submitting code.
 
-### A note on AGPL and the web
+### A note on MIT and the web
 
-This is a browser game, so players receive a full copy of the JavaScript. AGPL-3.0 protects the *code*; CC BY-NC-SA 4.0 protects the *work*. Neither prevents viewing source, and neither is meant to. If you are looking for obfuscation, this is not that project.
+This is a browser game, so players receive a full copy of the JavaScript. MIT protects the *code* — take it, fork it, ship it under another name. CC BY-NC-SA 4.0 protects the *work* — the story stays non-commercial and share-alike. Neither prevents viewing source, and neither is meant to. If you are looking for obfuscation, this is not that project.
 
 ---
 

@@ -1,48 +1,69 @@
 # Licence Scope
 
-This repository is **path-based dual-licensed**. One licence cannot serve both the code and the story, so the split is by path.
+This repository uses a **three-layer licence model**. The division follows the
+revenue model, not the importance of the code: what ships as a playable build is
+treated differently from what is read, and what is read is treated differently
+from what is compiled.
 
 ## Summary
 
-| Path | Licence | SPDX |
-|---|---|---|
-| `index.html` inside the release archive (all executable content) | GNU Affero General Public License v3.0 | `AGPL-3.0-only` |
-| `README.md`, `README.zh-CN.md` | CC BY-NC-SA 4.0 | `CC-BY-NC-SA-4.0` |
-| `LICENSE-SCOPE.md`, `THIRD_PARTY_NOTICES.md` | CC BY-NC-SA 4.0 | `CC-BY-NC-SA-4.0` |
-| `docs/**` (outlines, world bible, design notes) | CC BY-NC-SA 4.0 | `CC-BY-NC-SA-4.0` |
-| `LICENSES/**` | licence texts, verbatim | — |
-| `LICENSE` | AGPL-3.0 text, verbatim | — |
+| Layer | Path | Licence | SPDX |
+|---|---|---|---|
+| L1 — Narrative and documentation | `docs/**`, and every Markdown file at the repository root (including the notice pages) | CC BY-NC-SA 4.0 | `CC-BY-NC-SA-4.0` |
+| L2 — Code | `docs/canon/check_canon.py`, `docs/ops/check_aigc.py`, any `.js` / `.py` / build config committed here, and the `index.html` source inside the release archive | MIT | `MIT` |
+| L3 — Release artefacts | The packaged build itself (`duyinbu-<version>.zip`) | All Rights Reserved — no resale, no re-publication | `LicenseRef-Proprietary` |
+| — | `LICENSES/**`, `LICENSE` | licence texts, verbatim | — |
+
+`LICENSE` holds the MIT text because that is the licence GitHub must detect for
+the code. It grants rights in **code only**. Nothing in it licenses the story.
 
 ## The rules behind the split
 
 **0. The licence follows the file, not the path it sits in.**
-The executable file is distributed through the Releases page rather than committed to the trunk. That changes nothing about the licence: the archive is source as written, unminified, and AGPL-3.0 travels with it. Anyone who obtains the build has the source.
 
 **1. Executable content follows the code licence, wherever it lives.**
-If a Markdown or narrative file contains a runnable snippet — a shader, a JavaScript block, a config fragment meant to be executed — that snippet is AGPL-3.0 even though the surrounding prose is not. The file's path decides the prose; the snippet's nature decides the code.
+A runnable snippet inside a Markdown file — a shader, a JavaScript block, a config
+fragment meant to be executed — is MIT even though the surrounding prose is not.
+The file's path decides the prose; the snippet's nature decides the code.
 
 **2. Non-executable content follows the narrative licence, wherever it lives.**
-Comments, strings, and text inside `index.html` that constitute story content (dialogue, item descriptions, chapter titles) remain narrative material under CC BY-NC-SA 4.0. The executable shell around them is AGPL-3.0. Where a single file is genuinely inseparable, the stricter obligation applies to the whole file.
+Comments, strings, and text inside `index.html` that constitute story content
+(dialogue, item descriptions, chapter titles) remain narrative material under
+CC BY-NC-SA 4.0. The executable shell around them is MIT. Where a single file is
+genuinely inseparable, the stricter obligation applies to the whole file.
 
 **3. Names are not licensed.**
-`渡阴簿`, `Duyinbu`, `Duyinbu · The Ferrying Ledger`, and the series identity are trademarks of the author and are **not** covered by either licence. Forking and redistributing the code is permitted; shipping a derivative under these names is not. Rename your fork.
+`渡阴簿`, `Duyinbu`, `Duyinbu · The Ferrying Ledger`, and the series identity are
+trademarks of the author and are **not** covered by either licence. Forking and
+redistributing the code is permitted; shipping a derivative under these names is
+not. Rename your fork.
 
-**4. Third-party components are not ours to license.**
-See `THIRD_PARTY_NOTICES.md`. Three.js is MIT and remains MIT; our licence does not extend to it.
+**4. What is withheld from every layer.**
+The trademark, the story, and the packaged build. MIT on the code does not carry
+the setting with it: an engine fork that renames itself and writes its own script
+is allowed, an engine fork that keeps the twelve houses, the ledger, or the names
+is not.
+
+**5. Third-party components are not ours to license.**
+See `THIRD_PARTY_NOTICES.md`. Three.js is MIT and remains MIT.
 
 ## What this means in practice
 
 **You may**, without asking:
-- Read, run, and study the game
-- Fork it, modify it, publish your modified version — provided you offer its source to users who interact with it over a network (AGPL) 
-- Translate the game, redistribute the story outline non-commercially, make fan works (CC BY-NC-SA, derivatives stay under the same licence, with attribution)
+- Read, run, and study everything in this repository
+- Fork the code, modify it, publish your modified version under a different name
+- Translate the story, redistribute the outlines non-commercially, make fan works
+  (CC BY-NC-SA: derivatives stay under the same licence, with attribution)
 
 **You may not**:
-- Sell the game, its story, or a derivative of either
-- Take the world, characters, or plot and use them in a commercial product of any kind
+- Sell the story, the world, or any derivative of either
 - Re-publish a modified build under the original name
+- Redistribute the packaged release archive
 - Strip the attribution and licence notices
 
 ## Commercial use
 
-Commercial licensing is available on request — open an issue. The default answer for a commercial project that respects the setting is a conversation, not a refusal.
+Commercial licensing of the *content* is available on request — open an issue.
+The code needs no permission at all: MIT already grants it.
+
+---

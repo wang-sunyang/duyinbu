@@ -44,3 +44,7 @@ dropping the name is always allowed; keeping the name is not.
 3. further steps as available
 
 Contact: nightglean@foxmail.com — subject prefix `[TRADEMARK]`.
+
+---
+
+> AI 生成初稿，人工裁校定稿。2026-12-03

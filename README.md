@@ -131,11 +131,11 @@ The docs are written in Chinese; these two READMEs are the English-facing surfac
 ├── CONTRIBUTING.zh-CN.md
 ├── SECURITY.md                 # how to report a vulnerability
 ├── SECURITY.zh-CN.md
-├── LICENSE                     # AGPL-3.0 — applies to code
+├── LICENSE                     # MIT — applies to code only
 ├── LICENSE-SCOPE.md            # which path falls under which licence
 ├── THIRD_PARTY_NOTICES.md      # third-party components and their terms
 ├── LICENSES/
-│   ├── AGPL-3.0.txt            # applies to code
+│   ├── MIT.txt                 # applies to code
 │   └── CC-BY-NC-SA-4.0.txt     # applies to narrative, docs, world bible
 └── docs/
     ├── README.md               # index — read this one first
@@ -223,7 +223,7 @@ The first release archive ships with the phase-one demo. Until then there is no 
 
 Offline delivery is not a gesture, it is isolation. A page that a URL can open turns a source repository into an online publication — and when the form changes, so does every rule that applies to it.
 
-The archive holds **source as written** — not minified, not obfuscated, no build step. Getting the zip means getting the source, which is what discharges the AGPL obligation; a second copy in the trunk is not required.
+The archive holds **source as written** — not minified, not obfuscated, no build step. Getting the zip means getting the source, which is the whole of the offer; a second copy in the trunk is not required.
 
 ---
 
@@ -258,10 +258,11 @@ Under the Measures for Labeling AI-Generated Synthetic Content (in force 2025-09
 
 ## Licensing
 
-This project is **path-based dual-licensed**, because code and story have opposite needs: code wants to travel, narrative wants to stay yours.
+This project is **licensed in three layers**, because code, story and build have three different needs: code wants to travel, narrative wants to stay yours, and the build is the thing that is actually sold.
 
-- **Code** — `index.html` and everything executable in it: **AGPL-3.0**. If you modify it and let people interact with it over a network, you must offer those users the source.
+- **Code** — `index.html` and everything executable in it: **MIT**. Take it, fork it, ship it, rename it.
 - **Narrative and docs** — story outlines, world bible, design notes, everything under `docs/`: **CC BY-NC-SA 4.0**. Share and adapt freely, no commercial use, derivatives under the same licence.
+- **Release archive** — the playable build itself: **All Rights Reserved**. No resale, no re-publication.
 - **Name and world marks** — `渡阴簿` / `Duyinbu` and the Duyinbu world remain all rights reserved. Fork the code, don't ship it under this name.
 
 See [LICENSE-SCOPE.md](LICENSE-SCOPE.md) for the exact path-by-path split.
@@ -276,7 +277,7 @@ Licensing and distribution are different questions. A licence says what you may 
 | **Overseas** | Downloadable builds via itch.io / Steam |
 | **Forking and reposting** | Allowed, but not as a publicly hosted playable version, and not under this name |
 
-AGPL is a hard constraint on the code (serve it over a network and you owe those users the source); non-commercial is just as hard on the narrative. Together they mean anyone may take the source, and no one may repackage it into an online game.
+The code is deliberately loose — MIT asks for nothing but the notice. The narrative is deliberately tight — non-commercial, share-alike. The tension is the point: anyone may take the engine and build their own thing with it, and no one may take this world and sell it. MIT does not carry the setting with it; a fork that keeps the twelve houses, the ledger, or the names is not a code fork, it is a derivative of the story.
 
 Commercial licensing enquiries: open an issue.
 

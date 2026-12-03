@@ -11,7 +11,7 @@ This project embeds no third-party source code and ships no third-party assets. 
 - **Copyright**: © 2010–2023 three.js authors
 - **Project**: https://threejs.org
 
-Not bundled. Loaded at runtime from a public CDN, unmodified. The MIT licence continues to govern Three.js; the AGPL-3.0 / CC BY-NC-SA 4.0 terms in this repository apply only to original work in this repository.
+Not bundled. Loaded at runtime from a public CDN, unmodified. The MIT licence continues to govern Three.js; the MIT / CC BY-NC-SA 4.0 terms in this repository apply only to original work in this repository.
 
 If you need the demo to run fully offline with no network request, download `three.min.js` alongside `index.html` and change the script tag to a relative path. The MIT licence permits this.
 
